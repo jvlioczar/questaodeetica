@@ -248,7 +248,7 @@ Como o site se organiza:
 - [Loteria do nascimento](https://questaodeetica.biblioverse.org/ferramentas/loteria-do-nascimento.html): Se você nascesse como um animal explorado qualquer, de que espécie seria? Com os números reais.
 - [Um ano em escala](https://questaodeetica.biblioverse.org/ferramentas/escala-do-ano.html): Se todos os animais fossem um ano, quantos segundos seriam os explorados?
 - [Benefício da dúvida](https://questaodeetica.biblioverse.org/ferramentas/beneficio-da-duvida.html): A matriz de decisão para quando não sabemos se um ser sente.
-- [Calculadora do dano da morte](https://questaodeetica.biblioverse.org/ferramentas/dano-da-morte.html): Tempo de vida perdido e qualidade de vida: o raciocínio dos AVAQs.
+- [Calculadora do dano da morte](https://questaodeetica.biblioverse.org/ferramentas/dano-da-morte.html): Quanto a morte tira de quem morre, pelo tempo perdido e pelo que já foi vivido.
 - [Calculadora de prioridades](https://questaodeetica.biblioverse.org/ferramentas/prioridades.html): Gravidade, tratabilidade e negligência: onde um recurso ajuda mais?
 - [Identifique o argumento](https://questaodeetica.biblioverse.org/ferramentas/identifique-o-argumento.html): Leia uma frase comum e descubra qual tentativa de justificativa ela usa.
 - [Seriedade de um risco-s](https://questaodeetica.biblioverse.org/ferramentas/riscos-s.html): Gravidade vezes probabilidade: compare cenários de sofrimento futuro.

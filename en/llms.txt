@@ -248,7 +248,7 @@ How the site is organized:
 - [Birth Lottery](https://questaodeetica.biblioverse.org/en/tools/birth-lottery.html): If you were born as a random exploited animal, what species would you be? With the real numbers.
 - [A Year to Scale](https://questaodeetica.biblioverse.org/en/tools/a-year-to-scale.html): If all animals were one year, how many seconds would the exploited ones be?
 - [Benefit of the Doubt](https://questaodeetica.biblioverse.org/en/tools/benefit-of-the-doubt.html): The decision matrix for when we do not know whether a being can feel.
-- [Harm of Death Calculator](https://questaodeetica.biblioverse.org/en/tools/harm-of-death.html): Lifetime lost and quality of life: the reasoning behind QALYs.
+- [Harm of Death Calculator](https://questaodeetica.biblioverse.org/en/tools/harm-of-death.html): How much death takes from the one who dies, by time lost and by what was already lived.
 - [Priority Calculator](https://questaodeetica.biblioverse.org/en/tools/priorities.html): Severity, tractability and neglectedness: where does a resource help most?
 - [Spot the Argument](https://questaodeetica.biblioverse.org/en/tools/spot-the-argument.html): Read a common saying and find out which attempted justification it uses.
 - [How Serious Is an S-Risk?](https://questaodeetica.biblioverse.org/en/tools/s-risks.html): Severity times probability: compare scenarios of future suffering.

@@ -418,19 +418,52 @@
 
   if (tipoF === 'morte') {
     var ex = $('#dm-ex');
+    /* prioritarismo de Atkinson: g crescente e côncava; com gama = 0, g(t) = t e a conta vira a da privação pura */
+    var gAtk = function (t, gam) {
+      if (t <= 0) return 0;
+      if (gam < 1e-9) return t;
+      return Math.pow(t, 1 - gam) / (1 - gam);
+    };
+    /* magnitude do dano da morte: g(P + F) - g(P), com P o bem-estar já vivido e F o que seria vivido */
+    var danoM = function (P, F, gam) { return gAtk(P + F, gam) - gAtk(P, gam); };
+    var CRI = [10, 10], IDO = [70, 15];   /* exemplo do artigo: [vivido, que viria] */
     var upd3 = function () {
-      var a = +$('#dm-a').value, v = +$('#dm-v').value, q = $('#dm-q').value / 100;
-      $('#dm-qv').textContent = num(q, 2);
-      var perd = Math.max(0, v - a), avaq = perd * q, pct = v > 0 ? Math.min(100, 100 * a / v) : 0;
+      var a = Math.max(0, +$('#dm-a').value || 0), v = Math.max(0, +$('#dm-v').value || 0);
+      var q = $('#dm-q').value / 100, qp = $('#dm-qp').value / 100, gam = $('#dm-g').value / 100;
+      $('#dm-qv').textContent = num(q, 2); $('#dm-qpv').textContent = num(qp, 2); $('#dm-gv').textContent = num(gam, 2);
+      var perd = Math.max(0, v - a), F = perd * q, Pv = a * qp;
+      var pct = v > 0 ? Math.min(100, 100 * a / v) : 0;
       var vd = $('#dm-vida').children; vd[0].style.width = pct + '%'; vd[1].style.width = (100 - pct) + '%';
-      $('#dm-res').innerHTML = ES
-        ? 'Años de vida perdidos: <strong>' + num(perd) + '</strong>. AVAC perdidos: <strong>' + num(avaq) + '</strong>. El individuo vivió el ' + num(pct) + '% de la vida que podría haber tenido. Cuanto antes llega la muerte, mayor es la pérdida, aunque sea indolora.'
-        : EN
-        ? 'Years of life lost: <strong>' + num(perd) + '</strong>. QALYs lost: <strong>' + num(avaq) + '</strong>. The individual lived ' + num(pct) + '% of the life they could have had. The earlier the death, the greater the loss, even if it is painless.'
-        : 'Anos de vida perdidos: <strong>' + num(perd) + '</strong>. AVAQs perdidos: <strong>' + num(avaq) + '</strong>. O indivíduo viveu ' + num(pct) + '% da vida que poderia ter. Quanto mais cedo a morte, maior a perda, mesmo que ela seja indolor.';
+      var dPrio = danoM(Pv, F, gam);
+      var linha1 = L('Anos de vida perdidos: <strong>' + num(perd) + '</strong>. Bem-estar perdido (F), em anos ajustados pela qualidade: <strong>' + num(F, 2) + '</strong>. Bem-estar já vivido (P): <strong>' + num(Pv, 2) + '</strong>. O indivíduo viveu ' + num(pct) + '% da vida que poderia ter.',
+                     'Years of life lost: <strong>' + num(perd) + '</strong>. Well-being lost (F), in quality-adjusted years: <strong>' + num(F, 2) + '</strong>. Well-being already lived (P): <strong>' + num(Pv, 2) + '</strong>. The individual lived ' + num(pct) + '% of the life they could have had.',
+                     'Años de vida perdidos: <strong>' + num(perd) + '</strong>. Bienestar perdido (F), en años ajustados por calidad: <strong>' + num(F, 2) + '</strong>. Bienestar ya vivido (P): <strong>' + num(Pv, 2) + '</strong>. El individuo vivió el ' + num(pct) + '% de la vida que podría haber tenido.');
+      var linha2 = gam < 1e-9
+        ? L('Com γ = 0 não se dá prioridade a quem está pior, e o dano é igual ao bem-estar perdido: <strong>' + num(F, 2) + '</strong>. Aumente o γ para ver o passado entrar na conta.',
+            'With γ = 0 no priority is given to whoever is worse off, and the harm equals the well-being lost: <strong>' + num(F, 2) + '</strong>. Raise γ to bring the past into the calculation.',
+            'Con γ = 0 no se da prioridad a quien está peor, y el daño es igual al bienestar perdido: <strong>' + num(F, 2) + '</strong>. Aumenta γ para que el pasado entre en la cuenta.')
+        : L('Peso moral do dano com prioridade γ = ' + num(gam, 2) + ': <strong>' + num(dPrio, 2) + '</strong>. É um índice, não um número de anos: só diz alguma coisa comparado com outro caso. Quanto mais bem-estar o indivíduo já teve, menor fica esse peso.',
+            'Moral weight of the harm with priority γ = ' + num(gam, 2) + ': <strong>' + num(dPrio, 2) + '</strong>. It is an index, not a number of years: it only says something compared with another case. The more well-being the individual has already had, the smaller this weight becomes.',
+            'Peso moral del daño con prioridad γ = ' + num(gam, 2) + ': <strong>' + num(dPrio, 2) + '</strong>. Es un índice, no un número de años: solo dice algo comparado con otro caso. Cuanto más bienestar ya tuvo el individuo, menor es ese peso.');
+      $('#dm-res').innerHTML = linha1 + '<br>' + linha2;
+
+      /* comparação criança x pessoa idosa, com o mesmo γ */
+      var dc = danoM(CRI[0], CRI[1], gam), di = danoM(IDO[0], IDO[1], gam);
+      var mx = Math.max(dc, di) || 1;
+      var rc = L('Criança', 'Child', 'Niña'), ri = L('Pessoa idosa', 'Older person', 'Persona mayor');
+      grafico($('#dm-comp'), [[rc, 100 * dc / mx, num(dc, 2)], [ri, 100 * di / mx, num(di, 2), 'mau']], 100);
+      var vira = null, antes = danoM(CRI[0], CRI[1], 0) > danoM(IDO[0], IDO[1], 0);
+      for (var gg = 1; gg <= 95; gg++) {
+        if ((danoM(CRI[0], CRI[1], gg / 100) > danoM(IDO[0], IDO[1], gg / 100)) !== antes) { vira = gg / 100; break; }
+      }
+      var maior = dc > di ? rc : di > dc ? ri : L('empate', 'a tie', 'empate');
+      $('#dm-comp-res').innerHTML = L(
+        'Dano maior agora: <strong>' + maior + '</strong>. Sem prioridade, a pessoa idosa perde mais tempo de vida e por isso sai na frente. ' + (vira ? 'A partir de γ ≈ <strong>' + num(vira, 2) + '</strong> a resposta vira, e a morte da criança passa a ser o dano maior: ela perde quase o mesmo e tinha muito menos acumulado.' : ''),
+        'Greater harm now: <strong>' + maior + '</strong>. With no priority, the older person loses more lifetime and so comes out ahead. ' + (vira ? 'From γ ≈ <strong>' + num(vira, 2) + '</strong> the answer flips, and the child’s death becomes the greater harm: she loses almost as much and had far less accumulated.' : ''),
+        'Daño mayor ahora: <strong>' + maior + '</strong>. Sin prioridad, la persona mayor pierde más tiempo de vida y por eso queda por delante. ' + (vira ? 'A partir de γ ≈ <strong>' + num(vira, 2) + '</strong> la respuesta cambia, y la muerte de la niña pasa a ser el daño mayor: pierde casi lo mismo y tenía mucho menos acumulado.' : ''));
     };
     ex.addEventListener('change', function () { var o = ex.selectedOptions[0]; if (o.dataset.a) { $('#dm-a').value = o.dataset.a; $('#dm-v').value = o.dataset.v; } upd3(); });
-    $$('#dm-a,#dm-v,#dm-q').forEach(function (x) { x.addEventListener('input', upd3); }); upd3();
+    $$('#dm-a,#dm-v,#dm-q,#dm-qp,#dm-g').forEach(function (x) { x.addEventListener('input', upd3); }); upd3();
   }
 
   if (tipoF === 'prior') {
