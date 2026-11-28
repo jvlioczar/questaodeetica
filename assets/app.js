@@ -463,6 +463,8 @@
         'Daño mayor ahora: <strong>' + maior + '</strong>. Sin prioridad, la persona mayor pierde más tiempo de vida y por eso queda por delante. ' + (vira ? 'A partir de γ ≈ <strong>' + num(vira, 2) + '</strong> la respuesta cambia, y la muerte de la niña pasa a ser el daño mayor: pierde casi lo mismo y tenía mucho menos acumulado.' : ''));
     };
     ex.addEventListener('change', function () { var o = ex.selectedOptions[0]; if (o.dataset.a) { $('#dm-a').value = o.dataset.a; $('#dm-v').value = o.dataset.v; } upd3(); });
+    /* digitar a idade ou a expectativa vira escolha propria: o rotulo do animal deixaria de valer */
+    $$('#dm-a,#dm-v').forEach(function (x) { x.addEventListener('input', function () { ex.value = 'custom'; }); });
     $$('#dm-a,#dm-v,#dm-q,#dm-qp,#dm-g').forEach(function (x) { x.addEventListener('input', upd3); }); upd3();
   }
 
