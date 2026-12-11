@@ -257,8 +257,8 @@ Cómo se organiza el sitio:
 - [Calculadora de las teorías](https://sentienceandethics.org/es/herramientas/calculadora-de-las-teorias.html): Suma, promedio, maximin, prioridad, igualdad, suficiencia: mira qué elige cada teoría.
 
 ## Otros idiomas
-- [Português (original)](https://sentienceandethics.org/llms.txt)
-- [English](https://sentienceandethics.org/en/llms.txt)
+- [English](https://sentienceandethics.org/llms.txt)
+- [Português (original)](https://sentienceandethics.org/pt/llms.txt)
 
 ## Optional
 - [Texto completo en Markdown](https://sentienceandethics.org/llms-full-es.txt): el texto original de los 12 volúmenes, con las notas, en un solo archivo.

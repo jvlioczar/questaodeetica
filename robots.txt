@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://sentienceandethics.org/sitemap.xml
-Sitemap: https://sentienceandethics.org/en/sitemap.xml
+Sitemap: https://sentienceandethics.org/pt/sitemap.xml
 Sitemap: https://sentienceandethics.org/es/sitemap.xml
