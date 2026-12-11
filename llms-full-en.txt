@@ -1,16 +1,16 @@
-# A Question of Ethics: full text
+# Sentience and Ethics: full text
 
 > The complete original text of Luciano Carlos Cunha’s 12 volumes, with each chapter’s notes, translated into English by the site. Without the site’s study layers.
 
-Source: https://questaodeetica.biblioverse.org/en/
+Source: https://sentienceandethics.org/en/
 
 ## Volume I: Discussing Speciesism
 
-https://questaodeetica.biblioverse.org/en/v1/
+https://sentienceandethics.org/en/v1/
 
 ### An Overview of the Debate on the Moral Consideration of Animals
 
-https://questaodeetica.biblioverse.org/en/v1/01-an-overview-of-the-debate-on-the-moral-consideration-of.html
+https://sentienceandethics.org/en/v1/01-an-overview-of-the-debate-on-the-moral-consideration-of.html
 
 #### 1.1 Views according to which nonhuman animals do not matter in themselves
 
@@ -64,7 +64,7 @@ These two kinds of situations show that most people rely on a moral double stand
 
 ### Is Species What Matters?
 
-https://questaodeetica.biblioverse.org/en/v1/02-is-species-what-matters.html
+https://sentienceandethics.org/en/v1/02-is-species-what-matters.html
 
 #### 2.1 A double standard
 
@@ -98,7 +98,7 @@ Of course, there are other attempts to justify anthropocentrism, discussed elsew
 
 ### Could Metaphysical Characteristics Justify Speciesism?
 
-https://questaodeetica.biblioverse.org/en/v1/03-could-metaphysical-characteristics-justify-speciesism.html
+https://sentienceandethics.org/en/v1/03-could-metaphysical-characteristics-justify-speciesism.html
 
 #### 3.1 The appeal to metaphysical characteristics
 
@@ -125,7 +125,7 @@ The third problem is that there are reasons to think that whether or not one pos
 
 ### Could the Possession of Capacities or Relationships Justify Speciesism?
 
-https://questaodeetica.biblioverse.org/en/v1/04-could-the-possession-of-capacities-or-relationships.html
+https://sentienceandethics.org/en/v1/04-could-the-possession-of-capacities-or-relationships.html
 
 #### 4.1 The appeal to capacities
 
@@ -156,7 +156,7 @@ The third problem is that there are reasons to think that whether or not one pos
 
 ### Could Humans' Supposed Potential Justify Speciesism?
 
-https://questaodeetica.biblioverse.org/en/v1/05-could-humans-supposed-potential-justify-speciesism.html
+https://sentienceandethics.org/en/v1/05-could-humans-supposed-potential-justify-speciesism.html
 
 #### 5.1 The appeal to potential
 
@@ -186,7 +186,7 @@ The third (and main) problem is that the reasons we have, for example, not to ca
 
 ### Is What Matters Belonging to the Same Species as Those Who Have Certain Capacities?
 
-https://questaodeetica.biblioverse.org/en/v1/06-is-what-matters-belonging-to-the-same-species-as-those.html
+https://sentienceandethics.org/en/v1/06-is-what-matters-belonging-to-the-same-species-as-those.html
 
 #### 6.1 The appeal to the group
 
@@ -232,7 +232,7 @@ The fourth problem is that, although it avoids being biased in the way the previ
 
 ### If Species Are Not a Social Construct, Is Speciesism Justified?
 
-https://questaodeetica.biblioverse.org/en/v1/07-if-species-are-not-a-social-construct-is-speciesism.html
+https://sentienceandethics.org/en/v1/07-if-species-are-not-a-social-construct-is-speciesism.html
 
 #### 7.1 The appeal to the distinction between the biological and the socially constructed
 
@@ -261,7 +261,7 @@ Racism and sexism are unjust because they disadvantage individuals of certain gr
 
 ### If Speciesism Is Natural, Is Speciesism Justified?
 
-https://questaodeetica.biblioverse.org/en/v1/08-if-speciesism-is-natural-is-speciesism-justified.html
+https://sentienceandethics.org/en/v1/08-if-speciesism-is-natural-is-speciesism-justified.html
 
 #### 8.1 The appeal to nature
 
@@ -301,7 +301,7 @@ All of this leads us to the following conclusion: there seems to be no correlati
 
 ### Does the Fact That Speciesist Practices Are Traditions Show That We Should Respect Them?
 
-https://questaodeetica.biblioverse.org/en/v1/09-does-the-fact-that-speciesist-practices-are-traditions.html
+https://sentienceandethics.org/en/v1/09-does-the-fact-that-speciesist-practices-are-traditions.html
 
 #### 9.1 A double standard depending on the victims' species
 
@@ -359,7 +359,7 @@ Everything discussed here seems to show that the fact that a practice is traditi
 
 ### If Ethics Is a Human Activity, Is It Just to Disregard Animals?
 
-https://questaodeetica.biblioverse.org/en/v1/10-if-ethics-is-a-human-activity-is-it-just-to-disregard.html
+https://sentienceandethics.org/en/v1/10-if-ethics-is-a-human-activity-is-it-just-to-disregard.html
 
 #### 10.1 The appeal to ethics as a human activity
 
@@ -392,7 +392,7 @@ In short, this argument is no different from the appeal to capacities and the ap
 
 ### If Ethics Is an Invention, Is It Just to Disadvantage Animals?
 
-https://questaodeetica.biblioverse.org/en/v1/11-if-ethics-is-an-invention-is-it-just-to-disadvantage.html
+https://sentienceandethics.org/en/v1/11-if-ethics-is-an-invention-is-it-just-to-disadvantage.html
 
 #### 11.1 The claim that ethics is an invention
 
@@ -418,7 +418,7 @@ All of this seems to show that it is false that, if ethics is a human activity, 
 
 ### If Ethics Was Invented for Self-Protection, Is It Just to Disadvantage Animals?
 
-https://questaodeetica.biblioverse.org/en/v1/12-if-ethics-was-invented-for-self-protection-is-it-just-to.html
+https://sentienceandethics.org/en/v1/12-if-ethics-was-invented-for-self-protection-is-it-just-to.html
 
 #### 12.1 The appeal to self-interest
 
@@ -450,7 +450,7 @@ The argument in question confuses *describing* how the activity of ethics arose 
 
 ### Attempts to Justify Speciesism That Appeal to Authorities
 
-https://questaodeetica.biblioverse.org/en/v1/13-attempts-to-justify-speciesism-that-appeal-to-authorities.html
+https://sentienceandethics.org/en/v1/13-attempts-to-justify-speciesism-that-appeal-to-authorities.html
 
 #### 13.1 A moral double standard
 
@@ -500,7 +500,7 @@ That is why, if our goal is really to discover which practices are justifiable, 
 
 ### The Appeal to Differentiated Degrees of Moral Status
 
-https://questaodeetica.biblioverse.org/en/v1/14-the-appeal-to-differentiated-degrees-of-moral-status.html
+https://sentienceandethics.org/en/v1/14-the-appeal-to-differentiated-degrees-of-moral-status.html
 
 #### 14.1 The Magnitude Thesis
 
@@ -584,7 +584,7 @@ All of this seems to show that a privileged status for humans or for beings capa
 
 ### Attempts to Justify Speciesism That Appeal to Metaethics
 
-https://questaodeetica.biblioverse.org/en/v1/15-attempts-to-justify-speciesism-that-appeal-to-metaethics.html
+https://sentienceandethics.org/en/v1/15-attempts-to-justify-speciesism-that-appeal-to-metaethics.html
 
 #### 15.1 When metaethical claims are disguised normative claims
 
@@ -644,11 +644,11 @@ That being so, both asserting "there is no right and wrong in ethics" and assert
 
 ## Volume II: Considering Sentient Beings
 
-https://questaodeetica.biblioverse.org/en/v2/
+https://sentienceandethics.org/en/v2/
 
 ### What Is Relevant to Knowing to Whom We Owe Consideration?
 
-https://questaodeetica.biblioverse.org/en/v2/01-what-is-relevant-to-knowing-to-whom-we-owe-consideration.html
+https://sentienceandethics.org/en/v2/01-what-is-relevant-to-knowing-to-whom-we-owe-consideration.html
 
 #### 1.1 A double standard
 
@@ -715,7 +715,7 @@ The disregard that nonhuman animals typically receive arises, at least in part, 
 
 ### What Is the Argument from Species Overlap?
 
-https://questaodeetica.biblioverse.org/en/v2/02-what-is-the-argument-from-species-overlap.html
+https://sentienceandethics.org/en/v2/02-what-is-the-argument-from-species-overlap.html
 
 The *argument from species overlap*, despite having a rather strange and complicated name, is an easy argument to understand. Moreover, it is one of the main arguments in defense of respect for nonhuman animals. It arises as a response to attempts to justify disregard for nonhuman animals that appeal to capacities or relationships. All of this will be explained in detail below.
 
@@ -739,7 +739,7 @@ Moreover, the lack of those capacities and relationships in those humans is norm
 
 ### What Is Sentience and Why Does It Matter?
 
-https://questaodeetica.biblioverse.org/en/v2/03-what-is-sentience-and-why-does-it-matter.html
+https://sentienceandethics.org/en/v2/03-what-is-sentience-and-why-does-it-matter.html
 
 If what is relevant to knowing to whom to give moral consideration is knowing who can be harmed and benefited, then it is important to investigate what makes someone capable of being harmed and benefited. That is where the importance of *sentience*[6] lies.
 
@@ -763,7 +763,7 @@ Therefore, to know which beings to consider, it is important to know which ones 
 
 ### Which Beings Are Sentient?
 
-https://questaodeetica.biblioverse.org/en/v2/04-which-beings-are-sentient.html
+https://sentienceandethics.org/en/v2/04-which-beings-are-sentient.html
 
 #### 4.1 Why is it important to know which beings are sentient?
 
@@ -834,7 +834,7 @@ So far, every sentient being belongs to the animal kingdom. But this may change 
 
 ### Why Equal Consideration?
 
-https://questaodeetica.biblioverse.org/en/v2/05-why-equal-consideration.html
+https://sentienceandethics.org/en/v2/05-why-equal-consideration.html
 
 #### 5.1 Hierarchical views
 
@@ -902,7 +902,7 @@ For example, if non-organic sentient beings come to exist in the future (for exa
 
 ### Could Questions of Desert Justify Speciesism?
 
-https://questaodeetica.biblioverse.org/en/v2/06-could-questions-of-desert-justify-speciesism.html
+https://sentienceandethics.org/en/v2/06-could-questions-of-desert-justify-speciesism.html
 
 #### 6.1 The principle of equal consideration
 
@@ -931,7 +931,7 @@ The criterion of desert refers to individuals who can be held responsible (even 
 
 ### Is the Rejection of Speciesism Compatible with Only One View of Ethics?
 
-https://questaodeetica.biblioverse.org/en/v2/07-is-the-rejection-of-speciesism-compatible-with-only-one.html
+https://sentienceandethics.org/en/v2/07-is-the-rejection-of-speciesism-compatible-with-only-one.html
 
 #### 7.1 To reject speciesism, is it necessary to subscribe to a specific ethical theory?
 
@@ -978,7 +978,7 @@ That any plausible ethical theory must reject speciesism (and, consequently, adv
 
 ### If We Reject Speciesism, How Will We Decide Questions of Priority?
 
-https://questaodeetica.biblioverse.org/en/v2/08-if-we-reject-speciesism-how-will-we-decide-questions-of.html
+https://sentienceandethics.org/en/v2/08-if-we-reject-speciesism-how-will-we-decide-questions-of.html
 
 In the vast majority of situations, we will be unable to avoid harming every individual, nor will we be able to help everyone in need. Given this, someone might think that, if we give equal consideration to all sentient beings, we will have no guide for deciding: if everyone counts equally, how will we decide on priority[34]? Wouldn't it be necessary to build hierarchies of moral status? For example, if someone assigns a higher status to humans, or to the most intelligent beings, they will have a criterion for deciding in cases of conflict.
 
@@ -997,7 +997,7 @@ Sometimes two or more criteria point in the same direction, and at other times t
 
 ### But Aren't Humans Capable of Suffering to a Greater Degree?
 
-https://questaodeetica.biblioverse.org/en/v2/09-but-aren-t-humans-capable-of-suffering-to-a-greater-degree.html
+https://sentienceandethics.org/en/v2/09-but-aren-t-humans-capable-of-suffering-to-a-greater-degree.html
 
 It is sometimes argued that prioritizing humans is consistent with equal consideration. The reason for this would be that, because of their more sophisticated cognitive capacities, humans would suffer more intensely. For example, they are capable of suffering from anticipating and remembering negative events.
 
@@ -1015,7 +1015,7 @@ Therefore, greater cognitive capacity does not always entail greater harm. In fa
 
 ### What Would We Decide Under Conditions of Impartiality?
 
-https://questaodeetica.biblioverse.org/en/v2/10-what-would-we-decide-under-conditions-of-impartiality.html
+https://sentienceandethics.org/en/v2/10-what-would-we-decide-under-conditions-of-impartiality.html
 
 #### 10.1 The impartiality test
 
@@ -1092,7 +1092,7 @@ These were just a few examples of applying the impartiality method to our decisi
 
 ### Testing Whether an Attitude Is Speciesist
 
-https://questaodeetica.biblioverse.org/en/v2/11-testing-whether-an-attitude-is-speciesist.html
+https://sentienceandethics.org/en/v2/11-testing-whether-an-attitude-is-speciesist.html
 
 An attitude is speciesist if it is unjust toward sentient beings who do not belong to a certain species (or species) — as, for example, when it is unjust toward those who are not human — or who do belong to a certain species (or species) — as, for example, when it is unjust toward animals classified as members of invasive species.
 
@@ -1131,7 +1131,7 @@ All of this seems to indicate not only that there is no justification for what i
 
 ### How Much Importance Should We Give to the Situation of Animals?
 
-https://questaodeetica.biblioverse.org/en/v2/12-how-much-importance-should-we-give-to-the-situation-of.html
+https://sentienceandethics.org/en/v2/12-how-much-importance-should-we-give-to-the-situation-of.html
 
 Anyone who advocates for animals has very likely come across this objection: "why worry about nonhuman animals while there are still so many humans in need of help?"
 
@@ -1150,7 +1150,7 @@ The reverse is not seen as absurd only because of the predominance of speciesism
 
 ### Uncertainty About Sentience and the Benefit of the Doubt
 
-https://questaodeetica.biblioverse.org/en/v2/13-uncertainty-about-sentience-and-the-benefit-of-the-doubt.html
+https://sentienceandethics.org/en/v2/13-uncertainty-about-sentience-and-the-benefit-of-the-doubt.html
 
 #### 13.1 Moral consideration and uncertainty about whether a being is sentient
 
@@ -1247,11 +1247,11 @@ We also examined the position that the degree of moral consideration should depe
 
 ## Volume III: Animals and the Harm of Death
 
-https://questaodeetica.biblioverse.org/en/v3/
+https://sentienceandethics.org/en/v3/
 
 ### What Does the Harm of Death Consist Of?
 
-https://questaodeetica.biblioverse.org/en/v3/01-what-does-the-harm-of-death-consist-of.html
+https://sentienceandethics.org/en/v3/01-what-does-the-harm-of-death-consist-of.html
 
 #### 1.1 Introduction
 
@@ -1301,7 +1301,7 @@ Above we saw some reasons for rejecting the Epicurean view of death and maintain
 
 ### Discussing the Claim That Animals Are Not Harmed by Death
 
-https://questaodeetica.biblioverse.org/en/v3/02-discussing-the-claim-that-animals-are-not-harmed-by-death.html
+https://sentienceandethics.org/en/v3/02-discussing-the-claim-that-animals-are-not-harmed-by-death.html
 
 #### 2.1 Views that deny that animals are harmed by death
 
@@ -1366,7 +1366,7 @@ If this is correct, then every sentient being with the possibility of a minimall
 
 ### Objections to the Account of the Harm of Death as the Prevention of What Is Positive
 
-https://questaodeetica.biblioverse.org/en/v3/03-objections-to-the-account-of-the-harm-of-death-as-the.html
+https://sentienceandethics.org/en/v3/03-objections-to-the-account-of-the-harm-of-death-as-the.html
 
 #### 3.1 The epistemological problem
 
@@ -1400,7 +1400,7 @@ One objection to this response is to point out that, if no one is harmed by not 
 
 ### Are Those Incapable of Intellectual Pleasures Only Slightly Harmed by Death?
 
-https://questaodeetica.biblioverse.org/en/v3/04-are-those-incapable-of-intellectual-pleasures-only.html
+https://sentienceandethics.org/en/v3/04-are-those-incapable-of-intellectual-pleasures-only.html
 
 It is sometimes argued that the more cognitively sophisticated experiences are, the more valuable they are, and that, for this reason, someone is harmed to a greater degree if they cannot experience them[21]. This view is sometimes used to argue that, since nonhuman animals are not capable of the intellectual pleasures of which normal adult humans are capable, death would not deprive them of anything very valuable. According to this view, although nonhuman animals are harmed by death, it would be a small harm to them, and therefore there would be nothing very wrong with killing them or with failing to save their lives.
 
@@ -1416,7 +1416,7 @@ The second (and main) problem is that, even if intellectual pleasures were more 
 
 ### How Can We Assess How Much Someone Is Harmed by Death?
 
-https://questaodeetica.biblioverse.org/en/v3/05-how-can-we-assess-how-much-someone-is-harmed-by-death.html
+https://sentienceandethics.org/en/v3/05-how-can-we-assess-how-much-someone-is-harmed-by-death.html
 
 #### 5.1 The magnitude of the harm of death: future and past aspects
 
@@ -1495,7 +1495,7 @@ In the next chapter we will discuss some objections to measuring the magnitude o
 
 ### Objections to Assessing the Magnitude of the Harm of Death on the Basis of QALYs
 
-https://questaodeetica.biblioverse.org/en/v3/06-objections-to-assessing-the-magnitude-of-the-harm-of.html
+https://sentienceandethics.org/en/v3/06-objections-to-assessing-the-magnitude-of-the-harm-of.html
 
 #### 6.1 The objection from absurd implications
 
@@ -1558,7 +1558,7 @@ Of course, this also does not show that there cannot be other criteria for measu
 
 ### Do Animals Have Weaker Psychological Connectedness?
 
-https://questaodeetica.biblioverse.org/en/v3/07-do-animals-have-weaker-psychological-connectedness.html
+https://sentienceandethics.org/en/v3/07-do-animals-have-weaker-psychological-connectedness.html
 
 It is sometimes argued that, for someone to be greatly harmed by death, they must maintain strong *psychological connectedness* with their future[36]. By *psychological connectedness* is meant the degree to which memories, character traits, beliefs, desires, intentions, etc., are retained.
 
@@ -1593,7 +1593,7 @@ Thus, even if the degree of psychological connectedness is relevant to the magni
 
 ### Discussing the Claim That Animals Are Replaceable
 
-https://questaodeetica.biblioverse.org/en/v3/08-discussing-the-claim-that-animals-are-replaceable.html
+https://sentienceandethics.org/en/v3/08-discussing-the-claim-that-animals-are-replaceable.html
 
 It is sometimes argued that there is nothing wrong with killing nonhuman animals, as long as they have led a meaningful life up to that point, are killed painlessly, and are replaced by others who would be born to take their place and lead equally positive lives (and so the cycle would continue). This argument is sometimes used to defend the use of animals for consumption. It is commonly said that consuming animals benefits them, since "otherwise they would not be born". Let us call this position the *replaceability defense*.
 
@@ -1628,7 +1628,7 @@ If what these examples suggest is correct, then one of the main defenses of the 
 
 ### Are Nonhuman Animals Only Slightly Harmed by Death?
 
-https://questaodeetica.biblioverse.org/en/v3/09-are-nonhuman-animals-only-slightly-harmed-by-death.html
+https://sentienceandethics.org/en/v3/09-are-nonhuman-animals-only-slightly-harmed-by-death.html
 
 #### 9.1 The appeal to psychological connectedness
 
@@ -1697,7 +1697,7 @@ Dossena (2024a, 2024b) has made a very honest and thorough analysis both of the 
 
 ### The Claim That Having Little Time Left Makes Death a Small Harm
 
-https://questaodeetica.biblioverse.org/en/v3/10-the-claim-that-having-little-time-left-makes-death-a.html
+https://sentienceandethics.org/en/v3/10-the-claim-that-having-little-time-left-makes-death-a.html
 
 #### 10.1 The claim that it is not wrong to kill animals who have little time ahead of them
 
@@ -1787,7 +1787,7 @@ The only way to deny these implications would be to demonstrate that humans shou
 
 ### What If Humans Were More Harmed by Death?
 
-https://questaodeetica.biblioverse.org/en/v3/11-what-if-humans-were-more-harmed-by-death.html
+https://sentienceandethics.org/en/v3/11-what-if-humans-were-more-harmed-by-death.html
 
 #### 11.1 Common views about killing and about saving lives
 
@@ -1848,7 +1848,7 @@ Important: in this chapter we assumed solely for the sake of argument that human
 
 ### Differentiated Moral Status, the Harm of Death, and the Wrongness of Killing
 
-https://questaodeetica.biblioverse.org/en/v3/12-differentiated-moral-status-the-harm-of-death-and-the.html
+https://sentienceandethics.org/en/v3/12-differentiated-moral-status-the-harm-of-death-and-the.html
 
 #### 12.1 The harm of death and the wrongness of killing
 
@@ -1999,7 +1999,7 @@ If what has been argued above is correct, it seems that there is no way to justi
 
 ### Further Reflections: Death, Annihilation, Rational Decision, and Probabilities
 
-https://questaodeetica.biblioverse.org/en/v3/13-further-reflections-death-annihilation-rational-decision.html
+https://sentienceandethics.org/en/v3/13-further-reflections-death-annihilation-rational-decision.html
 
 #### 13.1 The imprecision of the terms "death" and "life"
 
@@ -2107,11 +2107,11 @@ It might seem at first glance that, if we take into account various possible pos
 
 ## Volume IV: The Debate on Animal Exploitation
 
-https://questaodeetica.biblioverse.org/en/v4/
+https://sentienceandethics.org/en/v4/
 
 ### How Do the Animals Exploited by Humans Live and Die?
 
-https://questaodeetica.biblioverse.org/en/v4/01-how-do-the-animals-exploited-by-humans-live-and-die.html
+https://sentienceandethics.org/en/v4/01-how-do-the-animals-exploited-by-humans-live-and-die.html
 
 #### 1.1 Animal exploitation
 
@@ -2427,7 +2427,7 @@ The reason it is unjust to do the same to humans is not that humans belong to th
 
 ### Why Is Animal Exploitation Unjust?
 
-https://questaodeetica.biblioverse.org/en/v4/02-why-is-animal-exploitation-unjust.html
+https://sentienceandethics.org/en/v4/02-why-is-animal-exploitation-unjust.html
 
 Consider the following claims:
 
@@ -2495,7 +2495,7 @@ This also means that animal exploitation does not cease to be unjust, nor does i
 
 ### What Is Veganism?
 
-https://questaodeetica.biblioverse.org/en/v4/03-what-is-veganism.html
+https://sentienceandethics.org/en/v4/03-what-is-veganism.html
 
 Animals are exploited because there is demand for animal products and services. Every time people pay for such products and services, they cause more animals to be born to suffer all the horrors we saw in chapter 1.
 
@@ -2511,7 +2511,7 @@ For these reasons, veganism, besides being a way of trying to avoid causing harm
 
 ### What About Plants?
 
-https://questaodeetica.biblioverse.org/en/v4/04-what-about-plants.html
+https://sentienceandethics.org/en/v4/04-what-about-plants.html
 
 A very common argument put forward in defense of consuming animals claims that whatever could make it wrong to consume animals implies that it would also be wrong to consume plants, and so it makes no difference whether we consume one or the other. Let us call this argument the *plant objection*. It comes in two variants, discussed separately below.
 
@@ -2579,7 +2579,7 @@ Usually, when people realize that the plant objection implies fruitarianism, the
 
 ### The Objection That Consuming Animals Is Natural
 
-https://questaodeetica.biblioverse.org/en/v4/05-the-objection-that-consuming-animals-is-natural.html
+https://sentienceandethics.org/en/v4/05-the-objection-that-consuming-animals-is-natural.html
 
 One of the most common objections to veganism is the claim that eating meat is natural. It is also common for animal advocates to respond by denying that consuming animals is natural for humans. Below we will see that both the objection and this response suffer from the same problem: they assume that if a behavior is natural, it is justified. There are different things someone might mean when they claim that eating meat is natural. We will discuss each of them below.
 
@@ -2617,7 +2617,7 @@ We have seen that there are several things someone might mean when they claim th
 
 ### The Claim That Consuming Animals Puts an End to Their Suffering
 
-https://questaodeetica.biblioverse.org/en/v4/06-the-claim-that-consuming-animals-puts-an-end-to-their.html
+https://sentienceandethics.org/en/v4/06-the-claim-that-consuming-animals-puts-an-end-to-their.html
 
 #### 6.1 Is consuming animals right because it puts an end to their suffering?
 
@@ -2669,7 +2669,7 @@ This shows that the claim that we should consume them because doing so would fre
 
 ### Is Raising Animals for Consumption Justified Because It Brings Them into Existence?
 
-https://questaodeetica.biblioverse.org/en/v4/07-is-raising-animals-for-consumption-justified-because-it.html
+https://sentienceandethics.org/en/v4/07-is-raising-animals-for-consumption-justified-because-it.html
 
 #### 7.1 Does consuming animals benefit them by bringing them into existence?
 
@@ -2765,7 +2765,7 @@ Finally, we have seen that, even if we did not take the harm of death into accou
 
 ### Does It Matter What We Would Do on a Desert Island or in a Burning House?
 
-https://questaodeetica.biblioverse.org/en/v4/08-does-it-matter-what-we-would-do-on-a-desert-island-or-in.html
+https://sentienceandethics.org/en/v4/08-does-it-matter-what-we-would-do-on-a-desert-island-or-in.html
 
 Scenarios involving catastrophic situations are often brought up in order to justify consuming animals. For example, it is sometimes said that, since most of us would consider it right to kill an animal if that were necessary to survive on a desert island, consuming animals is justified. At other times it is said that, since most of us would choose to save a relative rather than a nonhuman animal from a burning house, consuming animals is justified. In the view of these arguments' proponents, this would show that the criterion of species is not unjust in the way the criteria of race and gender are.
 
@@ -2775,7 +2775,7 @@ The third, and main, problem is that, whatever the right action in catastrophic 
 
 ### Is It Necessary to Consume Animal Products?
 
-https://questaodeetica.biblioverse.org/en/v4/09-is-it-necessary-to-consume-animal-products.html
+https://sentienceandethics.org/en/v4/09-is-it-necessary-to-consume-animal-products.html
 
 It is sometimes argued that consuming animal products is necessary for maintaining good health and that, therefore, consuming animals is justified.
 
@@ -2801,7 +2801,7 @@ For example, the Academy of Nutrition and Dietetics concluded that a well-planne
 
 ### Is Veganism Only for the Rich?
 
-https://questaodeetica.biblioverse.org/en/v4/10-is-veganism-only-for-the-rich.html
+https://sentienceandethics.org/en/v4/10-is-veganism-only-for-the-rich.html
 
 Veganism is the practice of avoiding harming nonhuman animals. Where food is concerned, adopting veganism means not consuming animal products.
 
@@ -2815,7 +2815,7 @@ Of course, there are certain processed vegan products that are more expensive th
 
 ### If the World Went Vegan, Would There Be an Excess of Domesticated Animals?
 
-https://questaodeetica.biblioverse.org/en/v4/11-if-the-world-went-vegan-would-there-be-an-excess-of.html
+https://sentienceandethics.org/en/v4/11-if-the-world-went-vegan-would-there-be-an-excess-of.html
 
 Animal exploitation is sometimes defended on the grounds that, if the world went vegan, it would be overrun by domesticated animals, since humans would no longer kill them.
 
@@ -2831,7 +2831,7 @@ Thus, as more and more people became vegan, gradually fewer animals would be bor
 
 ### Would Veganism Ruin the Economy and Cost Jobs?
 
-https://questaodeetica.biblioverse.org/en/v4/12-would-veganism-ruin-the-economy-and-cost-jobs.html
+https://sentienceandethics.org/en/v4/12-would-veganism-ruin-the-economy-and-cost-jobs.html
 
 #### 12.1 The objection that veganism would ruin the economy
 
@@ -2857,7 +2857,7 @@ The second problem concerns what the argument assumes about the facts. The argum
 
 ### But Does Veganism Really Have a Practical Impact?
 
-https://questaodeetica.biblioverse.org/en/v4/13-but-does-veganism-really-have-a-practical-impact.html
+https://sentienceandethics.org/en/v4/13-but-does-veganism-really-have-a-practical-impact.html
 
 In the world we live in, it is almost impossible to eliminate our contribution to animal exploitation entirely, since almost all products and services involve animal exploitation to some degree.
 
@@ -2882,7 +2882,7 @@ Thus, veganism certainly has a practical impact. And, as we have seen, this impa
 
 ### But Doesn't Veganism Cause Even More Deaths Than Consuming Animals?
 
-https://questaodeetica.biblioverse.org/en/v4/14-but-doesn-t-veganism-cause-even-more-deaths-than.html
+https://sentienceandethics.org/en/v4/14-but-doesn-t-veganism-cause-even-more-deaths-than.html
 
 It is sometimes argued that, contrary to what might seem at first glance, veganism causes even more deaths than consuming animals. According to this claim, this would be because of the animal deaths caused as a side effect of agriculture, such as the accidental deaths of small animals during harvesting and the transport of plant foods, and even intentional deaths, as in the use of pesticides during planting[150].
 
@@ -2910,7 +2910,7 @@ Therefore, even if it were true that practicing veganism killed more animals bec
 
 ### Does Concern for Species Justify Consuming Animals?
 
-https://questaodeetica.biblioverse.org/en/v4/15-does-concern-for-species-justify-consuming-animals.html
+https://sentienceandethics.org/en/v4/15-does-concern-for-species-justify-consuming-animals.html
 
 #### 15.1 The claim that consumption preserves domesticated species
 
@@ -2977,7 +2977,7 @@ We have seen that the first assumption is highly controversial; that there are s
 
 ### The Claim That the Struggle for Animals Should Be Put Off Until Later
 
-https://questaodeetica.biblioverse.org/en/v4/16-the-claim-that-the-struggle-for-animals-should-be-put-off.html
+https://sentienceandethics.org/en/v4/16-the-claim-that-the-struggle-for-animals-should-be-put-off.html
 
 It is often said that if it is already hard to get people to accept giving consideration to humans, it will be even harder to get them to accept giving consideration to nonhuman animals. On this basis, it is sometimes argued that we should fight for humans and leave the defense of nonhuman animals to future generations.
 
@@ -2995,7 +2995,7 @@ In the same way, the suggestion we are discussing may be a disguised speciesist 
 
 ### Aren't Animals Already Protected by the Law?
 
-https://questaodeetica.biblioverse.org/en/v4/17-aren-t-animals-already-protected-by-the-law.html
+https://sentienceandethics.org/en/v4/17-aren-t-animals-already-protected-by-the-law.html
 
 A common belief is that animals already have rights guaranteed by law, and that animal exploitation happens because the laws are systematically violated. However, that is not how things are. Animal exploitation is legal. It takes place within legal systems that legitimize it and ensure that it can continue to exist, protecting humans' interest in using animals as resources.
 
@@ -3024,7 +3024,7 @@ However, to achieve such a change in behavior, it is necessary to change the way
 
 ### The Claim That Animal Advocates Are Imposing Their Lifestyle
 
-https://questaodeetica.biblioverse.org/en/v4/18-the-claim-that-animal-advocates-are-imposing-their.html
+https://sentienceandethics.org/en/v4/18-the-claim-that-animal-advocates-are-imposing-their.html
 
 An objection frequently raised against guaranteeing legal rights for animals is the claim that this would be imposing on people, since it would force them to respect animals (for example, exploiting animals would then be prohibited).
 
@@ -3050,7 +3050,7 @@ In short, although these people do not consume animals, they hold a view about a
 
 ### The Exploitation of Insects and Why We Should Oppose It
 
-https://questaodeetica.biblioverse.org/en/v4/19-the-exploitation-of-insects-and-why-we-should-oppose-it.html
+https://sentienceandethics.org/en/v4/19-the-exploitation-of-insects-and-why-we-should-oppose-it.html
 
 #### 19.1 Are insects sentient?
 
@@ -3156,7 +3156,7 @@ If every sentient being matters, then the exploitation of insects (like that of 
 
 ### The Debate on Animal Experimentation
 
-https://questaodeetica.biblioverse.org/en/v4/20-the-debate-on-animal-experimentation.html
+https://sentienceandethics.org/en/v4/20-the-debate-on-animal-experimentation.html
 
 #### 20.1 Introduction
 
@@ -3327,11 +3327,11 @@ Therefore, there are good reasons to reject animal experimentation. This does no
 
 ## Volume V: Differences Between Environmentalism and Consideration for Animals
 
-https://questaodeetica.biblioverse.org/en/v5/
+https://sentienceandethics.org/en/v5/
 
 ### Respect for animals and environmentalism: complementary or opposed?
 
-https://questaodeetica.biblioverse.org/en/v5/01-respect-for-animals-and-environmentalism-complementary-or.html
+https://sentienceandethics.org/en/v5/01-respect-for-animals-and-environmentalism-complementary-or.html
 
 #### 1.1 Basic differences in foundations
 
@@ -3407,7 +3407,7 @@ These attitudes are often met with surprise. However, they should come as no sur
 
 ### The divergence concerns ends, not only means
 
-https://questaodeetica.biblioverse.org/en/v5/02-the-divergence-concerns-ends-not-only-means.html
+https://sentienceandethics.org/en/v5/02-the-divergence-concerns-ends-not-only-means.html
 
 #### 2.1 Different goals
 
@@ -3444,7 +3444,7 @@ Once we are clear on this point, we can move on to the next question: depending 
 
 ### Despite their differences, do animal advocacy and environmentalism converge in practice?
 
-https://questaodeetica.biblioverse.org/en/v5/03-despite-their-differences-do-animal-advocacy-and.html
+https://sentienceandethics.org/en/v5/03-despite-their-differences-do-animal-advocacy-and.html
 
 One might think that, despite their opposing goals, in practice animal advocacy and environmentalism always go hand in hand. For example, it is sometimes said that, since animals need the environment as a resource, and environmentalism aims to preserve the environment, animal advocates should support environmentalist measures. According to this view, the conflict is only in theory, not in practice. One problem with this view is that it fails to see that it is possible to preserve the environment in very different configurations, and that the configuration environmentalism aims at is not the best one (or even a minimally good one) for animals.
 
@@ -3465,7 +3465,7 @@ guided by environmentalist criteria, but rather by criteria that indicate *direc
 
 ### The divergence does not lie in a focus on the short or the long term
 
-https://questaodeetica.biblioverse.org/en/v5/04-the-divergence-does-not-lie-in-a-focus-on-the-short-or.html
+https://sentienceandethics.org/en/v5/04-the-divergence-does-not-lie-in-a-focus-on-the-short-or.html
 
 Consider below two different types of interventions affecting animals in the wild[28] and two common but mistaken beliefs about both.
 
@@ -3497,7 +3497,7 @@ In short, programs to help wild animals that are motivated by concern for the go
 
 ### Do ecological balance and biodiversity coincide with what is best for animals?
 
-https://questaodeetica.biblioverse.org/en/v5/05-do-ecological-balance-and-biodiversity-coincide-with-what.html
+https://sentienceandethics.org/en/v5/05-do-ecological-balance-and-biodiversity-coincide-with-what.html
 
 As we saw in chapter 4, many environmentalist programs are carried out in the name of preserving ecological balance and biodiversity. We also saw that several of these programs involve exterminating animals. In this chapter we will address another belief that contributes to animal advocates' acceptance of programs of this kind: the belief that ecological balance and biodiversity coincide with what is best for animals.
 
@@ -3524,7 +3524,7 @@ In short: ecological balance and biodiversity could only coincidentally result i
 
 ### Animal advocacy and environmentalism: the divergence is ethical, not scientific
 
-https://questaodeetica.biblioverse.org/en/v5/06-animal-advocacy-and-environmentalism-the-divergence-is.html
+https://sentienceandethics.org/en/v5/06-animal-advocacy-and-environmentalism-the-divergence-is.html
 
 Environmentalists need to draw on knowledge from ecology and other related sciences to achieve their goals. Because of this, there is an idea that, in order to use the existing knowledge in these fields and to obtain new knowledge in them, one must adopt an environmentalist stance. According to this view, programs aimed at helping wild animals, if their goal is to secure the good of the animals themselves[37] (and not, indirectly, an environmentalist goal), could not be scientifically informed.
 
@@ -3558,7 +3558,7 @@ Everything we have seen above clearly indicates that the normative perspective t
 
 ### Why is respect for animals confused with environmentalism?
 
-https://questaodeetica.biblioverse.org/en/v5/07-why-is-respect-for-animals-confused-with-environmentalism.html
+https://sentienceandethics.org/en/v5/07-why-is-respect-for-animals-confused-with-environmentalism.html
 
 We saw in the previous chapters that consideration for animals and environmentalism have divergent goals that often conflict in practice. We also saw that, despite this, these perspectives are often confused with each other. In this chapter we will look at a summary of the various factors that contribute to this confusion.
 
@@ -3614,7 +3614,7 @@ These are some of the main factors underlying the confusion between consideratio
 
 ### What do environmentalist extermination programs aim at?
 
-https://questaodeetica.biblioverse.org/en/v5/08-what-do-environmentalist-extermination-programs-aim-at.html
+https://sentienceandethics.org/en/v5/08-what-do-environmentalist-extermination-programs-aim-at.html
 
 It is not uncommon for environmentalist programs around the world to carry out mass exterminations of animals of species classified as invasive[57]. These programs are often supported by the public because of the belief that their goal is to ensure that, from then on, something even worse does not happen to animals. We saw in previous chapters that this is not what such programs aim at, since reducing suffering and death is not one of the goals of environmentalism. In this chapter we will investigate what such programs really aim at.
 
@@ -3645,7 +3645,7 @@ This strongly suggests that environmentalist practices involving the exterminati
 
 ### Is environmentalism anthropocentric?
 
-https://questaodeetica.biblioverse.org/en/v5/09-is-environmentalism-anthropocentric.html
+https://sentienceandethics.org/en/v5/09-is-environmentalism-anthropocentric.html
 
 In the previous chapters we saw the differences between environmentalism and consideration for animals. We also investigated some factors that can lead people to confuse one position with the other. In this chapter we will investigate a related question: is environmentalism anthropocentric?
 
@@ -3674,7 +3674,7 @@ This means that there are good reasons to reject not only positions like Linkola
 
 ### Questioning environmentalist assumptions
 
-https://questaodeetica.biblioverse.org/en/v5/10-questioning-environmentalist-assumptions.html
+https://sentienceandethics.org/en/v5/10-questioning-environmentalist-assumptions.html
 
 Many people take it as obvious that environmentalist programs to exterminate animals are justified. As we saw in previous chapters, in the case of many of these people this is due to the mistaken belief that such programs aim to reduce the suffering and deaths of animals from then on. However, there are also people who know that the goal of such programs is not to benefit animals and who nevertheless take it as obvious that such programs are justified. In this chapter we will discuss the theses implicitly assumed by this second group of people.
 
@@ -3732,7 +3732,7 @@ All of this leads us to conclude clearly that environmentalist practices that ca
 
 ### Why are animal advocates reluctant to acknowledge the divergence?
 
-https://questaodeetica.biblioverse.org/en/v5/11-why-are-animal-advocates-reluctant-to-acknowledge-the.html
+https://sentienceandethics.org/en/v5/11-why-are-animal-advocates-reluctant-to-acknowledge-the.html
 
 In the previous chapters we saw that many people who care about animals accept environmentalist programs because they mistakenly think the goal of environmentalism is to benefit animals. That is, environmentalism is often confused with animal advocacy. In chapter 7 we investigated several possible explanations for why this confusion exists and is so prevalent. In this chapter we will investigate something related, but different. We will investigate some possible reasons why, even after understanding the (theoretical and practical) opposition between consideration for animals and environmentalism, many animal advocates are reluctant to acknowledge this divergence and continue to act as if it did not exist.
 
@@ -3772,11 +3772,11 @@ Animal advocates, when they advocate the abolition of animal exploitation, right
 
 ## Volume VI: To Whom Do We Owe Moral Consideration?
 
-https://questaodeetica.biblioverse.org/en/v6/
+https://sentienceandethics.org/en/v6/
 
 ### What is relevant for knowing to whom we owe consideration?
 
-https://questaodeetica.biblioverse.org/en/v6/01-what-is-relevant-for-knowing-to-whom-we-owe-consideration.html
+https://sentienceandethics.org/en/v6/01-what-is-relevant-for-knowing-to-whom-we-owe-consideration.html
 
 #### 1.1 A double standard
 
@@ -3863,7 +3863,7 @@ However, the criterion of sentience, like any other criterion, is also criticize
 
 ### Is the criterion of sentience anthropocentric at bottom?
 
-https://questaodeetica.biblioverse.org/en/v6/02-is-the-criterion-of-sentience-anthropocentric-at-bottom.html
+https://sentienceandethics.org/en/v6/02-is-the-criterion-of-sentience-anthropocentric-at-bottom.html
 
 Proponents of anthropocentrism choose a typically human characteristic (for example, a certain way of reasoning) and assign moral standing to nonhuman animals according to their degree of similarity to humans in that characteristic. Defenders of the criterion of sentience are sometimes accused of doing the same[9]: they notice that sentience is a characteristic of humans, and choose to consider only beings that are sentient (excluding plants, fungi, and bacteria, for example). The objection concludes that, in both cases, only those who have similarities to humans receive consideration (all that changes, in each case, is the characteristic chosen as the standard of similarity).
 
@@ -3879,7 +3879,7 @@ Second, it is not that proponents of the criterion of sentience first postulate 
 
 ### Does the criterion of sentience discriminate against those who do not belong to the animal kingdom?
 
-https://questaodeetica.biblioverse.org/en/v6/03-does-the-criterion-of-sentience-discriminate-against.html
+https://sentienceandethics.org/en/v6/03-does-the-criterion-of-sentience-discriminate-against.html
 
 The criterion of sentience prescribes that we give moral consideration to all beings that have the capacity to have experiences, such as suffering and pleasure. The criterion of sentience is sometimes accused of committing a kingdom-based discrimination, by including members of the animal kingdom in the sphere of moral consideration and excluding members of other kingdoms, such as plants and fungi.
 
@@ -3898,7 +3898,7 @@ Therefore, the accusation of “kingdomism” does not hold up. The criterion of
 
 ### According to the criterion of sentience, is suffering the only problem?
 
-https://questaodeetica.biblioverse.org/en/v6/04-according-to-the-criterion-of-sentience-is-suffering-the.html
+https://sentienceandethics.org/en/v6/04-according-to-the-criterion-of-sentience-is-suffering-the.html
 
 Sentience is the capacity to have experiences. It is what distinguishes *individuals* from *things*: sentient beings are *someone*; nonsentient things are *something*. That is, sentient beings are not mere living bodies: they are individuals who can be positively or negatively affected. In the case of sentient beings, there is someone "inhabiting" those bodies.
 
@@ -3918,7 +3918,7 @@ Therefore, it is false that the criterion of sentience would not recognize the e
 
 ### If sentience is what matters, why are there harms that do not affect experiences?
 
-https://questaodeetica.biblioverse.org/en/v6/05-if-sentience-is-what-matters-why-are-there-harms-that-do.html
+https://sentienceandethics.org/en/v6/05-if-sentience-is-what-matters-why-are-there-harms-that-do.html
 
 As we have seen, to give moral consideration to someone is to avoid harming them and to seek to benefit them. The criterion of sentience holds that we should give moral consideration to all (and only) beings capable of having experiences. At the basis of the criterion of sentience is the idea that, for there to be harm and benefit, there must be *someone* who would be harmed or benefited, and what makes a being *someone* (and not merely *something*) is the capacity to have experiences. A shoe and a chair are *something*, because they are not sentient. I, you, a fish, a pig, and a shrimp, for example, are *someone*, because we are capable of having experiences, which is what gives us a first-person perspective (that is, we are not mere empty bodies: in our case there is someone inhabiting them).
 
@@ -3941,7 +3941,7 @@ In short, pointing to the possibility of harms that would not alter the amount o
 
 ### Does the criterion of sentience exclude insects?
 
-https://questaodeetica.biblioverse.org/en/v6/06-does-the-criterion-of-sentience-exclude-insects.html
+https://sentienceandethics.org/en/v6/06-does-the-criterion-of-sentience-exclude-insects.html
 
 It is sometimes claimed that the criterion of sentience excludes insects from the sphere of moral consideration[15]. According to this position, if we should give moral consideration to insects, then we should reject the criterion of sentience and adopt the criterion of biological life in its place.
 
@@ -3986,7 +3986,7 @@ If what this evidence suggests is correct, then these animals are not mere "livi
 
 ### Does accepting the criterion of sentience imply assuming that values are subjective?
 
-https://questaodeetica.biblioverse.org/en/v6/07-does-accepting-the-criterion-of-sentience-imply-assuming.html
+https://sentienceandethics.org/en/v6/07-does-accepting-the-criterion-of-sentience-imply-assuming.html
 
 Sentience-centered ethics holds that, for a situation to be good/bad, better/worse, there must be one or more individuals who are harmed or benefited in that situation. The criterion of sentience holds that the beings for whom things can go better or worse are sentient beings, that is, beings who have a subjectivity, since they are capable of experiences that can be positive or negative, can have their preferences satisfied or frustrated, and so on.
 
@@ -4002,7 +4002,7 @@ In short, the objection in question confuses two senses of the term "subjective"
 
 ### Are animals with simpler brains less sentient?
 
-https://questaodeetica.biblioverse.org/en/v6/08-are-animals-with-simpler-brains-less-sentient.html
+https://sentienceandethics.org/en/v6/08-are-animals-with-simpler-brains-less-sentient.html
 
 #### 8.1 The view that there are degrees of sentience
 
@@ -4069,7 +4069,7 @@ If what has been argued above is correct, there is no way to justify giving less
 
 ### If there is a need for environmental ethics, is the criterion of sentience wrong?
 
-https://questaodeetica.biblioverse.org/en/v6/09-if-there-is-a-need-for-environmental-ethics-is-the.html
+https://sentienceandethics.org/en/v6/09-if-there-is-a-need-for-environmental-ethics-is-the.html
 
 There is an argument holding that, if there is a need to develop an environmental ethics (that is, principles to guide our decisions that affect the environment), and if the questions addressed in environmental ethics make sense (that is, are not absurd questions), then nonsentient entities such as ecosystems or species have value *in themselves*, and not merely value as a resource for sentient beings[35].
 
@@ -4094,7 +4094,7 @@ It is possible that the most appropriate approach to questions of environmental 
 
 ### Isn't a World with Less Suffering, but Managed by Humans, Absurd?
 
-https://questaodeetica.biblioverse.org/en/v6/10-isn-t-a-world-with-less-suffering-but-managed-by-humans.html
+https://sentienceandethics.org/en/v6/10-isn-t-a-world-with-less-suffering-but-managed-by-humans.html
 
 One argument sometimes put forward in defense of the environmentalist view and against the sentience criterion is the following[37]. If how good or bad a situation is should be assessed solely by how it benefits or harms sentient beings, then we will have to say that a world with plastic trees is better if that means sentient beings suffer less and are happier (compared with a world with natural trees in which sentient beings are worse off)[38]. Proponents of this argument hold that it is absurd to think such a world would be better merely because it would contain less suffering and more happiness, and they conclude that we should therefore reject the sentience criterion.
 
@@ -4119,7 +4119,7 @@ So if we rid ourselves of this prejudice and imagine a human-modified ecosystem 
 
 ### If Sentient Beings Should Be Respected, Does Nature Have Intrinsic Value?
 
-https://questaodeetica.biblioverse.org/en/v6/11-if-sentient-beings-should-be-respected-does-nature-have.html
+https://sentienceandethics.org/en/v6/11-if-sentient-beings-should-be-respected-does-nature-have.html
 
 It is sometimes argued that if sentient beings should receive moral consideration, then nature has value *in itself*, since sentient beings are part of nature. On this view, this would also show that if we deny that nature has intrinsic value, we are at the same time disregarding sentient beings.
 
@@ -4142,7 +4142,7 @@ It is precisely the confusion of thinking that “nature” and “nonhuman anim
 
 ### Does the Sentience Criterion Imply Accepting Environmentalist Goals?
 
-https://questaodeetica.biblioverse.org/en/v6/12-does-the-sentience-criterion-imply-accepting.html
+https://sentienceandethics.org/en/v6/12-does-the-sentience-criterion-imply-accepting.html
 
 Environmentalist positions are generally defended on the grounds that nonsentient entities such as species, ecosystems, and natural processes have value *in themselves*, entirely independently of how they affect the good of sentient beings[45]. However, another possible defense of environmentalist goals is to claim that, even if we must consider only sentient beings, environmentalists' interest in achieving their goals (for example, the goal of ensuring that nature takes its course, without interventions to help animals[46]) must be taken into account and respected, because environmentalists are sentient beings.
 
@@ -4162,7 +4162,7 @@ Accordingly, satisfying the interest in “letting nature take its course” wou
 
 ### Do Species Have Interests?
 
-https://questaodeetica.biblioverse.org/en/v6/13-do-species-have-interests.html
+https://sentienceandethics.org/en/v6/13-do-species-have-interests.html
 
 The concept of *interest* often appears in debates about ethical issues. For example, we would say that it is in Maria's interest to avoid suffering, since suffering would harm her. Likewise, we would say that it is in Maria's interest to experience happiness, since happiness would benefit her. In more general terms, we can define the concept of interest as follows[49]:
 
@@ -4208,7 +4208,7 @@ Species are abstract entities. They are categories constructed by humans to grou
 
 ### If Some Nonsentient Entity Had Intrinsic Value, What Would Follow?
 
-https://questaodeetica.biblioverse.org/en/v6/14-if-some-nonsentient-entity-had-intrinsic-value-what-would.html
+https://sentienceandethics.org/en/v6/14-if-some-nonsentient-entity-had-intrinsic-value-what-would.html
 
 Consider the following question: do the nonsentient entities valued by environmentalism (such as ecosystems, species, natural processes, etc.) have value *in themselves*, or do they have value only *as resources* for sentient beings? It is often assumed that if they have intrinsic value, then killing nonhuman animals to preserve them is justified, as is prohibiting helping animals in the wild who are victims of natural processes. However, as we will see, this idea is mistaken.
 
@@ -4228,7 +4228,7 @@ For these reasons, even if the entities valued in environmentalism had intrinsic
 
 ### Is Biocentrism Better Because It Includes a Greater Number of Beings?
 
-https://questaodeetica.biblioverse.org/en/v6/15-is-biocentrism-better-because-it-includes-a-greater.html
+https://sentienceandethics.org/en/v6/15-is-biocentrism-better-because-it-includes-a-greater.html
 
 #### 15.1 Criteria for Moral Consideration of Different Scope
 
@@ -4261,7 +4261,7 @@ Therefore, it makes sense to claim that the biocentric criterion discriminates a
 
 ### Sentience and Life: What Has Value as an End and What Has Value as a Means?
 
-https://questaodeetica.biblioverse.org/en/v6/16-sentience-and-life-what-has-value-as-an-end-and-what-has.html
+https://sentienceandethics.org/en/v6/16-sentience-and-life-what-has-value-as-an-end-and-what-has.html
 
 #### 16.1 If Being Alive Is Necessary for Being Sentient, Does Being Alive Have Intrinsic Value?
 
@@ -4296,7 +4296,7 @@ All of this suggests that we have reasons to conclude the opposite of what the o
 
 ### Can Nonsentient Living Beings Be Harmed?
 
-https://questaodeetica.biblioverse.org/en/v6/17-can-nonsentient-living-beings-be-harmed.html
+https://sentienceandethics.org/en/v6/17-can-nonsentient-living-beings-be-harmed.html
 
 Biocentrism is the view that everything that is alive should receive direct moral consideration. Proponents of biocentrism[60] agree that it only makes sense to give moral consideration to beings that can be harmed and benefited. However, they disagree that sentience is necessary for there to be a possibility of harm or benefit. Instead, they argue that nonsentient living beings (such as plants and fungi, for example) can also be harmed and/or benefited.
 
@@ -4319,7 +4319,7 @@ It is hard to conceive how an organism could value certain states over others wi
 
 ### Does the Behavior of Certain Plants and Fungi Show That They Value Certain Things?
 
-https://questaodeetica.biblioverse.org/en/v6/18-does-the-behavior-of-certain-plants-and-fungi-show-that.html
+https://sentienceandethics.org/en/v6/18-does-the-behavior-of-certain-plants-and-fungi-show-that.html
 
 Certain nonsentient living beings exhibit certain behaviors. For example, plants absorb nutrients from the soil, carry out photosynthesis, some close and open in response to touch or light, and so on. There are also studies suggesting that plant growth is affected by sound stimuli, such as speech and music[62]. There is a common belief that these behaviors show that such organisms are sentient, or else that they have intentionality and a will to remain in this or that state, even if they are not sentient. What follows is an explanation of why this common belief is mistaken.
 
@@ -4351,7 +4351,7 @@ Thus, the lack in these organisms of a physical structure that performs the func
 
 ### Does Life Without Sentience Have Value?
 
-https://questaodeetica.biblioverse.org/en/v6/19-does-life-without-sentience-have-value.html
+https://sentienceandethics.org/en/v6/19-does-life-without-sentience-have-value.html
 
 #### 19.1 Sentience or Life?
 
@@ -4395,7 +4395,7 @@ In this condition, you would no longer be a living being, since you would no lon
 
 ### Does Every Living Being Have “Biological Interests”?
 
-https://questaodeetica.biblioverse.org/en/v6/20-does-every-living-being-have-biological-interests.html
+https://sentienceandethics.org/en/v6/20-does-every-living-being-have-biological-interests.html
 
 A specific case of anthropocentric speciesism consists in not considering certain interests of nonhuman animals because they do not have all the interests that humans have. For example, not taking into account a fish's interest in not suffering because they have no interest in reading a book. Humans have certain specific interests (as a result of their rational capacity), but they share with nonhuman animals certain “interests of sentience,” that is, interests whose existence requires only that the being in question be sentient.
 
@@ -4418,7 +4418,7 @@ Thus, the fact that sentient beings have certain interests whose satisfaction re
 
 ### If Plants Are Morally Considerable, Does It Make No Difference Whether We Eat Animals or Plants?
 
-https://questaodeetica.biblioverse.org/en/v6/21-if-plants-are-morally-considerable-does-it-make-no.html
+https://sentienceandethics.org/en/v6/21-if-plants-are-morally-considerable-does-it-make-no.html
 
 An alleged respect for all living beings is often invoked not in order to defend nonsentient living beings, but in an attempt to justify excluding nonhuman animals from the sphere of moral consideration. For example, the appeal to a supposed consideration for plants is very commonly used in an attempt to justify consuming animals.
 
@@ -4441,11 +4441,11 @@ In fact, as far as diet is concerned, the logical implication for someone who be
 
 ## Volume VII: Ethics and the Situation of Wild Animals
 
-https://questaodeetica.biblioverse.org/en/v7/
+https://sentienceandethics.org/en/v7/
 
 ### What Should We Do About Animals Living in the Wild?
 
-https://questaodeetica.biblioverse.org/en/v7/01-what-should-we-do-about-animals-living-in-the-wild.html
+https://sentienceandethics.org/en/v7/01-what-should-we-do-about-animals-living-in-the-wild.html
 
 A common belief is that, as far as animals living in the wild are concerned, we should simply stop harming them and “leave them alone,” and help them only if they are harmed directly or indirectly by human practices. When animals are victims of natural processes such as natural disasters, hunger, thirst, and disease, according to this position we should “let nature take its course.”
 
@@ -4463,7 +4463,7 @@ These, in short, are the central arguments of the proposal to help animals who a
 
 ### How Not to Understand the Issue
 
-https://questaodeetica.biblioverse.org/en/v7/02-how-not-to-understand-the-issue.html
+https://sentienceandethics.org/en/v7/02-how-not-to-understand-the-issue.html
 
 #### 2.1 The Idea That It Is Not an Ethical Issue
 
@@ -4487,7 +4487,7 @@ To illustrate, imagine that the same excuse were offered in a situation involvin
 
 ### How Do Natural Processes Typically Affect Wild Animals?
 
-https://questaodeetica.biblioverse.org/en/v7/03-how-do-natural-processes-typically-affect-wild-animals.html
+https://sentienceandethics.org/en/v7/03-how-do-natural-processes-typically-affect-wild-animals.html
 
 #### 3.1 The Situation of Wild Animals
 
@@ -4551,7 +4551,7 @@ Given what we have seen, there seem to be no reasons to suppose that the number 
 
 ### The View That It Is Not a Problem Because the Victims Are Nonhuman Animals
 
-https://questaodeetica.biblioverse.org/en/v7/04-the-view-that-it-is-not-a-problem-because-the-victims-are.html
+https://sentienceandethics.org/en/v7/04-the-view-that-it-is-not-a-problem-because-the-victims-are.html
 
 #### 4.1 The Disregard for Nonhuman Animals
 
@@ -4587,7 +4587,7 @@ If the argument above is sound, then the good of nonhuman animals matters in its
 
 ### Foundations of the Proposal to Help Victims of Natural Processes
 
-https://questaodeetica.biblioverse.org/en/v7/05-foundations-of-the-proposal-to-help-victims-of-natural.html
+https://sentienceandethics.org/en/v7/05-foundations-of-the-proposal-to-help-victims-of-natural.html
 
 #### 5.1 Introduction
 
@@ -4613,7 +4613,7 @@ Important: this supposition was made merely for the sake of argument, in order t
 
 ### Is the Proposal to Help Wild Animals Arrogant?
 
-https://questaodeetica.biblioverse.org/en/v7/06-is-the-proposal-to-help-wild-animals-arrogant.html
+https://sentienceandethics.org/en/v7/06-is-the-proposal-to-help-wild-animals-arrogant.html
 
 The proposal to help wild animals is sometimes accused of being arrogant because it involves interventions in the natural course of things[19]. It is commonly said that those who advocate helping wild animals are “playing God.” Does this accusation make sense?
 
@@ -4635,7 +4635,7 @@ A similar objection arises when it is said that those who advocate helping anima
 
 ### Is the Proposal to Help Wild Animals Anthropocentric?
 
-https://questaodeetica.biblioverse.org/en/v7/07-is-the-proposal-to-help-wild-animals-anthropocentric.html
+https://sentienceandethics.org/en/v7/07-is-the-proposal-to-help-wild-animals-anthropocentric.html
 
 There is an objection to the proposal to help wild animals that accuses it of imposing anthropocentric values on animals (or at least of humanizing them, by assuming that they value things only humans value)[20].
 
@@ -4651,7 +4651,7 @@ It could be objected that what is meant by the claim that the proposal to help a
 
 ### The Less Human Influence in the World, the Better?
 
-https://questaodeetica.biblioverse.org/en/v7/08-the-less-human-influence-in-the-world-the-better.html
+https://sentienceandethics.org/en/v7/08-the-less-human-influence-in-the-world-the-better.html
 
 It is sometimes argued that the proposal to help wild animals should be rejected because “the less human influence in the world, the better.” This claim can mean at least two different things. We will discuss each of them below.
 
@@ -4679,7 +4679,7 @@ Thus, if we adopt a standpoint of genuine concern for the victims, we will not s
 
 ### Is the Proposal to Help Wild Animals Welfarist?
 
-https://questaodeetica.biblioverse.org/en/v7/09-is-the-proposal-to-help-wild-animals-welfarist.html
+https://sentienceandethics.org/en/v7/09-is-the-proposal-to-help-wild-animals-welfarist.html
 
 Those who reject the proposal to help wild animals sometimes accuse it of being *welfarist*. The adjective welfarist is used in many senses. For example, in the debate over the morality of animal exploitation, it is used in at least three different senses, explained below.
 
@@ -4713,7 +4713,7 @@ In short, whatever position someone holds in the debates about regulationism (in
 
 ### Does the Proposal to Help Wild Animals Violate Their Freedom?
 
-https://questaodeetica.biblioverse.org/en/v7/10-does-the-proposal-to-help-wild-animals-violate-their.html
+https://sentienceandethics.org/en/v7/10-does-the-proposal-to-help-wild-animals-violate-their.html
 
 It is sometimes argued that the proposal to help wild animals should be rejected because it would allegedly violate the freedom of the animals who would be helped.
 
@@ -4744,7 +4744,7 @@ In fact, this is very common. There are a number of positions that advocate atti
 
 ### The Charge of Creating Dependency
 
-https://questaodeetica.biblioverse.org/en/v7/11-the-charge-of-creating-dependency.html
+https://sentienceandethics.org/en/v7/11-the-charge-of-creating-dependency.html
 
 There is an objection to the proposal to help wild animals that holds that helping them would make them dependent on human care and would take away their ability to survive.
 
@@ -4764,7 +4764,7 @@ Let us suppose that helping animals did make them dependent on human care. It wo
 
 ### The Charge of Paternalism
 
-https://questaodeetica.biblioverse.org/en/v7/12-the-charge-of-paternalism.html
+https://sentienceandethics.org/en/v7/12-the-charge-of-paternalism.html
 
 The proposal to help wild animals is sometimes accused of being *paternalistic*[26], that is, of aiming to *benefit *the one affected, but against what they *prefer*[27]. A paternalistic action occurs, for example, when a child wants to drive a car and we stop them in order to protect them. Hence the name paternalism, since it refers to the action of parents toward their children.
 
@@ -4795,7 +4795,7 @@ It could be objected that paternalism toward children would be justified because
 
 ### The Objection That Suffering Has Instrumental Value
 
-https://questaodeetica.biblioverse.org/en/v7/13-the-objection-that-suffering-has-instrumental-value.html
+https://sentienceandethics.org/en/v7/13-the-objection-that-suffering-has-instrumental-value.html
 
 One objection to the proposal to help wild animals holds that we should not minimize suffering because it has *instrumental* value for the very being who suffers[28]. For example, pain helps us avoid what would harm us.
 
@@ -4809,7 +4809,7 @@ Moreover, there are also reasons to avoid suffering even when it has instrumenta
 
 ### Does the Proposal to Help Animals See Humans as Separate from Nature?
 
-https://questaodeetica.biblioverse.org/en/v7/14-does-the-proposal-to-help-animals-see-humans-as-separate.html
+https://sentienceandethics.org/en/v7/14-does-the-proposal-to-help-animals-see-humans-as-separate.html
 
 The proposal to help wild animals is sometimes accused of seeing humans as something apart from nature. According to this view, if humans saw themselves as part of nature, they would advocate letting nature take its course, instead of trying to reduce the suffering and deaths of animals that result from natural processes.
 
@@ -4825,7 +4825,7 @@ In fact, no one accepts these theses for themselves. Someone who accepted them w
 
 ### If Nature Is Not Evil, Is Natural Suffering Neutral?
 
-https://questaodeetica.biblioverse.org/en/v7/15-if-nature-is-not-evil-is-natural-suffering-neutral.html
+https://sentienceandethics.org/en/v7/15-if-nature-is-not-evil-is-natural-suffering-neutral.html
 
 One objection to the proposal to help wild animals claims that, because the suffering in question is natural, it is *neutral in terms of value* (that is, it would not be something negative, as suffering caused by humans is), and that there are therefore no reasons to prevent it[29].
 
@@ -4843,7 +4843,7 @@ What generates reasons to prevent suffering is its negative character. If so, th
 
 ### If Nature Is Indifferent to the Suffering of Animals, Why Help Them?
 
-https://questaodeetica.biblioverse.org/en/v7/16-if-nature-is-indifferent-to-the-suffering-of-animals-why.html
+https://sentienceandethics.org/en/v7/16-if-nature-is-indifferent-to-the-suffering-of-animals-why.html
 
 Nature is indifferent to the suffering and death of animals. Ecosystems arise, endure, and disappear with complete indifference to the fate of animals. Some people believe this fact shows that we should not help animals who are victims of natural processes. For example, the philosopher J. Baird Callicott holds that the proposal to help animals should be rejected because it involves not accepting that suffering and death are part of life: “it is a view that denies the way things are and always have been”[30].
 
@@ -4863,7 +4863,7 @@ Accordingly, the fact that natural suffering is part of life does not imply that
 
 ### Does Respecting the Nature of Wild Animals Require Leaving Them to Fend for Themselves?
 
-https://questaodeetica.biblioverse.org/en/v7/17-does-respecting-the-nature-of-wild-animals-require.html
+https://sentienceandethics.org/en/v7/17-does-respecting-the-nature-of-wild-animals-require.html
 
 There is a position that holds that each individual should be treated according to what fulfills their nature, and that this nature is determined by the *territory* to which each individual belongs[31]. According to this position, the nature of members of the domestic territory is fulfilled by a long life free from suffering, and that of members of the wild territory is fulfilled if they are left to fend for themselves in a hostile environment. This view has been used as an objection to the proposal to help wild animals who live in the wild and are victims of natural processes.
 
@@ -4886,7 +4886,7 @@ In short, we must ask the following: why should we respect someone's nature? If 
 
 ### Isn't It Absurd to Intervene in Conflicts Between Animals?
 
-https://questaodeetica.biblioverse.org/en/v7/18-isn-t-it-absurd-to-intervene-in-conflicts-between-animals.html
+https://sentienceandethics.org/en/v7/18-isn-t-it-absurd-to-intervene-in-conflicts-between-animals.html
 
 In the wild, animals routinely engage in conflicts with animals of other species[33] (as in cases of predation and parasitism) and with animals of the same species[34] (as in disputes over food and territory, and also in sexual conflicts[35]). It is sometimes claimed that the proposal to help wild animals is absurd because it implies intervening in such conflicts[36]. In this chapter we will discuss the general question of conflicts between animals. The question of parasitism will be discussed in more detail in Chapter 30, and the question of predation in Chapter 31.
 
@@ -4922,7 +4922,7 @@ None of this necessarily means that, given the current state of knowledge, inter
 
 ### Which Fields Should Answer What to Do About Wild Animals?
 
-https://questaodeetica.biblioverse.org/en/v7/19-which-fields-should-answer-what-to-do-about-wild-animals.html
+https://sentienceandethics.org/en/v7/19-which-fields-should-answer-what-to-do-about-wild-animals.html
 
 Those who advocate helping animals living in the wild are sometimes accused of thinking that a question belongs to the field of ethics when it actually belongs to the field of ecology: “they are making value judgments where such judgments do not belong: they need some basic notions of ecology.” Does this criticism make sense? That is what we will discuss in this chapter.
 
@@ -4950,7 +4950,7 @@ Given the predominance of speciesism, knowledge from fields such as ecology has 
 
 ### Must Environmentalists Oppose Helping Wild Animals?
 
-https://questaodeetica.biblioverse.org/en/v7/20-must-environmentalists-oppose-helping-wild-animals.html
+https://sentienceandethics.org/en/v7/20-must-environmentalists-oppose-helping-wild-animals.html
 
 #### 20.1 Introduction
 
@@ -5016,7 +5016,7 @@ When what is at stake is the good of humans, this is already widely accepted, in
 
 ### Are We Morally Responsible Only for Human Practices?
 
-https://questaodeetica.biblioverse.org/en/v7/21-are-we-morally-responsible-only-for-human-practices.html
+https://sentienceandethics.org/en/v7/21-are-we-morally-responsible-only-for-human-practices.html
 
 #### 21.1 Moral responsibility and the origin of harm
 
@@ -5113,7 +5113,7 @@ The second is that we will also reject the view that holds that reasons to help 
 
 ### Attempts to Argue That Domesticated Animals Have Priority
 
-https://questaodeetica.biblioverse.org/en/v7/22-attempts-to-argue-that-domesticated-animals-have-priority.html
+https://sentienceandethics.org/en/v7/22-attempts-to-argue-that-domesticated-animals-have-priority.html
 
 #### 22.1 The historical debt argument
 
@@ -5154,7 +5154,7 @@ Thus, contrary to what the objection assumes, the degree of dependence criterion
 
 ### Would Helping Animals Prevent the Fittest Genes from Prevailing?
 
-https://questaodeetica.biblioverse.org/en/v7/23-would-helping-animals-prevent-the-fittest-genes-from.html
+https://sentienceandethics.org/en/v7/23-would-helping-animals-prevent-the-fittest-genes-from.html
 
 #### 23.1 The fittest genes argument
 
@@ -5192,7 +5192,7 @@ If what the objection in question proposes were acceptable, it would not be only
 
 ### Couldn't Helping Wild Animals Make Things Even Worse?
 
-https://questaodeetica.biblioverse.org/en/v7/24-couldn-t-helping-wild-animals-make-things-even-worse.html
+https://sentienceandethics.org/en/v7/24-couldn-t-helping-wild-animals-make-things-even-worse.html
 
 #### 24.1 Concern about long-term consequences
 
@@ -5245,7 +5245,7 @@ Therefore, given what we have seen above, the solution to the problem of wild an
 
 ### Objections That Question the Practicality of the Proposal to Help
 
-https://questaodeetica.biblioverse.org/en/v7/25-objections-that-question-the-practicality-of-the-proposal.html
+https://sentienceandethics.org/en/v7/25-objections-that-question-the-practicality-of-the-proposal.html
 
 #### 25.1 The objection that it is not possible to help everyone in need
 
@@ -5279,7 +5279,7 @@ All this shows that, far from it being pointless to focus on the issue of wild a
 
 ### What Is Already Being Done to Help Wild Animals?
 
-https://questaodeetica.biblioverse.org/en/v7/26-what-is-already-being-done-to-help-wild-animals.html
+https://sentienceandethics.org/en/v7/26-what-is-already-being-done-to-help-wild-animals.html
 
 #### 26.1 Introduction
 
@@ -5355,7 +5355,7 @@ These are just a few examples of what is already being done to help animals in t
 
 ### What Else Could Be Done to Help: Establishing Welfare Biology
 
-https://questaodeetica.biblioverse.org/en/v7/27-what-else-could-be-done-to-help-establishing-welfare.html
+https://sentienceandethics.org/en/v7/27-what-else-could-be-done-to-help-establishing-welfare.html
 
 #### 27.1 What is welfare biology?
 
@@ -5438,7 +5438,7 @@ These are just a few examples of ideological obstacles to the proposal to help w
 
 ### What Technologies Could Be Used to Help Animals in the Wild?
 
-https://questaodeetica.biblioverse.org/en/v7/28-what-technologies-could-be-used-to-help-animals-in-the.html
+https://sentienceandethics.org/en/v7/28-what-technologies-could-be-used-to-help-animals-in-the.html
 
 New technologies allow us to observe things that were never possible before, such as identifying insects individually and recognizing them later, and modeling how the various animal populations in a habitat affect one another's presence and numbers. Analysis of the data collected can inform us about the presence of species in an area, their numbers, the way the distribution of different groups of animals changes over time, and the factors that contribute to this, such as the animals' mortality, health and behavior. We will look at some examples below[133].
 
@@ -5462,7 +5462,7 @@ Continuous improvements in data processing power will increase our ability to us
 
 ### Do Animals Have a Right Not to Be Sterilized?
 
-https://questaodeetica.biblioverse.org/en/v7/29-do-animals-have-a-right-not-to-be-sterilized.html
+https://sentienceandethics.org/en/v7/29-do-animals-have-a-right-not-to-be-sterilized.html
 
 #### 29.1 The rights violation objection
 
@@ -5555,7 +5555,7 @@ The fact that many people have one kind of attitude toward humans and domesticat
 
 ### The Issue of Parasitism
 
-https://questaodeetica.biblioverse.org/en/v7/30-the-issue-of-parasitism.html
+https://sentienceandethics.org/en/v7/30-the-issue-of-parasitism.html
 
 A common belief is that the proposal to help wild animals would have to prohibit treating cases of parasitism, since it would save a single animal at the cost of the deaths of many, making the resulting situation worse.
 
@@ -5585,7 +5585,7 @@ Therefore, it is false that the proposal to prevent natural harms would prohibit
 
 ### The Issue of Predation
 
-https://questaodeetica.biblioverse.org/en/v7/31-the-issue-of-predation.html
+https://sentienceandethics.org/en/v7/31-the-issue-of-predation.html
 
 #### 31.1 The prevailing view
 
@@ -5770,7 +5770,7 @@ Our main conclusions were that: (1) there are good reasons for us to reduce the 
 
 ### Discussing Our Ability to Assess When Life Is or Is Not Worth Living
 
-https://questaodeetica.biblioverse.org/en/v7/32-discussing-our-ability-to-assess-when-life-is-or-is-not.html
+https://sentienceandethics.org/en/v7/32-discussing-our-ability-to-assess-when-life-is-or-is-not.html
 
 #### 32.1 The meaningful life argument
 
@@ -5810,7 +5810,7 @@ To argue that "letting nature take its course" results in a greater number of li
 
 ### The Prolonged Agony Argument
 
-https://questaodeetica.biblioverse.org/en/v7/33-the-prolonged-agony-argument.html
+https://sentienceandethics.org/en/v7/33-the-prolonged-agony-argument.html
 
 #### 33.1 The objection that extending lifespan is worse for animals
 
@@ -5836,7 +5836,7 @@ It is also false that all interventions prolong animals' lives: many merely prev
 
 ### The Objection That the Balance of the Situation of Animals in the Wild May Be Positive
 
-https://questaodeetica.biblioverse.org/en/v7/34-the-objection-that-the-balance-of-the-situation-of.html
+https://sentienceandethics.org/en/v7/34-the-objection-that-the-balance-of-the-situation-of.html
 
 #### 34.1 The claim that the overall balance may be positive
 
@@ -5886,7 +5886,7 @@ What should the decision depend on in these contexts? The next three chapters ad
 
 ### What Impact Does Veganism Have on the Situation of Wild Animals?
 
-https://questaodeetica.biblioverse.org/en/v7/35-what-impact-does-veganism-have-on-the-situation-of-wild.html
+https://sentienceandethics.org/en/v7/35-what-impact-does-veganism-have-on-the-situation-of-wild.html
 
 #### 35.1 The idea that preventing natural harms implies rejecting veganism
 
@@ -5929,7 +5929,7 @@ Ironically, the potential that the practice of veganism has to bring about impro
 
 ### The Debate on the Destruction of Nature
 
-https://questaodeetica.biblioverse.org/en/v7/36-the-debate-on-the-destruction-of-nature.html
+https://sentienceandethics.org/en/v7/36-the-debate-on-the-destruction-of-nature.html
 
 #### 36.1 The context
 
@@ -6022,7 +6022,7 @@ Thus, it seems that the burden of proof lies with the opponents of altruistic ki
 
 ### The Debate on the Expansion and Restoration of Nature
 
-https://questaodeetica.biblioverse.org/en/v7/37-the-debate-on-the-expansion-and-restoration-of-nature.html
+https://sentienceandethics.org/en/v7/37-the-debate-on-the-expansion-and-restoration-of-nature.html
 
 #### 37.1 A way of minimizing natural harms that escapes the common objections
 
@@ -6142,11 +6142,11 @@ When we look at a natural territory (for example, a forest), we do not have this
 
 ## Volume VIII: Effective Activism
 
-https://questaodeetica.biblioverse.org/en/v8/
+https://sentienceandethics.org/en/v8/
 
 ### How to Choose Which Causes and Problems to Prioritize and Which Strategies Are Best?
 
-https://questaodeetica.biblioverse.org/en/v8/01-how-to-choose-which-causes-and-problems-to-prioritize-and.html
+https://sentienceandethics.org/en/v8/01-how-to-choose-which-causes-and-problems-to-prioritize-and.html
 
 #### 1.1 Introduction
 
@@ -6307,7 +6307,7 @@ As you have surely noticed, the criteria we have seen do not provide a ready-mad
 
 ### How Does the Animal Cause Fare on the Priority Criteria?
 
-https://questaodeetica.biblioverse.org/en/v8/02-how-does-the-animal-cause-fare-on-the-priority-criteria.html
+https://sentienceandethics.org/en/v8/02-how-does-the-animal-cause-fare-on-the-priority-criteria.html
 
 #### 2.1 Introduction
 
@@ -6382,7 +6382,7 @@ However, two questions remain: (1) The animal cause deals with several problems.
 
 ### Among the Problems Affecting Animals, Which Are the Most Important?
 
-https://questaodeetica.biblioverse.org/en/v8/03-among-the-problems-affecting-animals-which-are-the-most.html
+https://sentienceandethics.org/en/v8/03-among-the-problems-affecting-animals-which-are-the-most.html
 
 #### 3.1 Introduction
 
@@ -6488,7 +6488,7 @@ This gives us twofold reasons to focus on these problems. First, simply because 
 
 ### The Use of Anthropocentric and Environmentalist Arguments in the Animal Cause
 
-https://questaodeetica.biblioverse.org/en/v8/04-the-use-of-anthropocentric-and-environmentalist-arguments.html
+https://sentienceandethics.org/en/v8/04-the-use-of-anthropocentric-and-environmentalist-arguments.html
 
 #### 4.1 The strategy of using anthropocentric or environmentalist arguments
 
@@ -6577,7 +6577,7 @@ One of the main reasons why there are risks that suffering of astronomical magni
 
 ### The Total Approach and the Sufficient Approach
 
-https://questaodeetica.biblioverse.org/en/v8/05-the-total-approach-and-the-sufficient-approach.html
+https://sentienceandethics.org/en/v8/05-the-total-approach-and-the-sufficient-approach.html
 
 #### 5.1 Introduction
 
@@ -6667,7 +6667,7 @@ Regardless of the answers to these difficult questions, it seems that arguing on
 
 ### Shifting the Focus in Debates: Why Is Speciesism Rarely Discussed?
 
-https://questaodeetica.biblioverse.org/en/v8/06-shifting-the-focus-in-debates-why-is-speciesism-rarely.html
+https://sentienceandethics.org/en/v8/06-shifting-the-focus-in-debates-why-is-speciesism-rarely.html
 
 #### 6.1 Shifting the focus
 
@@ -6775,7 +6775,7 @@ There are no good reasons for animal advocates to accept this shift of focus bec
 
 ### Moral Beliefs, Motivation to Act, and the Role of Ethical Reflection
 
-https://questaodeetica.biblioverse.org/en/v8/07-moral-beliefs-motivation-to-act-and-the-role-of-ethical.html
+https://sentienceandethics.org/en/v8/07-moral-beliefs-motivation-to-act-and-the-role-of-ethical.html
 
 #### 7.1 The case of animal ethics experts who consume animals
 
@@ -6823,7 +6823,7 @@ In view of this, some people might then think that it is better to abandon ratio
 
 ### Normative Objections Disguised as Strategic Objections
 
-https://questaodeetica.biblioverse.org/en/v8/08-normative-objections-disguised-as-strategic-objections.html
+https://sentienceandethics.org/en/v8/08-normative-objections-disguised-as-strategic-objections.html
 
 #### 8.1 Normative objections and strategic objections
 
@@ -6957,7 +6957,7 @@ As we saw in the previous section, the burden of proof lies with those who make 
 
 ### Focusing on Veganism versus Focusing on Reducing Consumption
 
-https://questaodeetica.biblioverse.org/en/v8/09-focusing-on-veganism-versus-focusing-on-reducing.html
+https://sentienceandethics.org/en/v8/09-focusing-on-veganism-versus-focusing-on-reducing.html
 
 #### 9.1 Avoiding biases when assessing strategies
 
@@ -7047,7 +7047,7 @@ The aim of this chapter, more than investigating which of these strategies is mo
 
 ### Why the Term Welfarism Is Highly Ambiguous
 
-https://questaodeetica.biblioverse.org/en/v8/10-why-the-term-welfarism-is-highly-ambiguous.html
+https://sentienceandethics.org/en/v8/10-why-the-term-welfarism-is-highly-ambiguous.html
 
 #### 10.1 Introduction
 
@@ -7099,7 +7099,7 @@ As should now be clear, since each of these terms concerns a different debate, a
 
 ### The Debate on Regulating Animal Exploitation
 
-https://questaodeetica.biblioverse.org/en/v8/11-the-debate-on-regulating-animal-exploitation.html
+https://sentienceandethics.org/en/v8/11-the-debate-on-regulating-animal-exploitation.html
 
 #### 11.1 Introduction
 
@@ -7312,7 +7312,7 @@ The example above compared the strategy of investing in reforms with the strateg
 
 ### The Debate on Cultivated Meat
 
-https://questaodeetica.biblioverse.org/en/v8/12-the-debate-on-cultivated-meat.html
+https://sentienceandethics.org/en/v8/12-the-debate-on-cultivated-meat.html
 
 #### 12.1 Introduction
 
@@ -7617,11 +7617,11 @@ Finally, we also saw that, although at present the use of cultivated meat techno
 
 ## Volume IX: Ethics and the Future
 
-https://questaodeetica.biblioverse.org/en/v9/
+https://sentienceandethics.org/en/v9/
 
 ### Future Risks for Sentient Beings: An Introduction
 
-https://questaodeetica.biblioverse.org/en/v9/01-future-risks-for-sentient-beings-an-introduction.html
+https://sentienceandethics.org/en/v9/01-future-risks-for-sentient-beings-an-introduction.html
 
 #### 1.1 The past, the present, and the future
 
@@ -7811,7 +7811,7 @@ The risks that the scenarios mentioned above will materialize are not trivial. I
 
 ### Temporal Impartiality: What It Is and Why It Matters
 
-https://questaodeetica.biblioverse.org/en/v9/02-temporal-impartiality-what-it-is-and-why-it-matters.html
+https://sentienceandethics.org/en/v9/02-temporal-impartiality-what-it-is-and-why-it-matters.html
 
 #### 2.1 Introduction
 
@@ -7907,7 +7907,7 @@ If our goal is for there to be less suffering in the world, we need to reject th
 
 ### The Objection That Future Beings Are Merely Potential Beings
 
-https://questaodeetica.biblioverse.org/en/v9/03-the-objection-that-future-beings-are-merely-potential.html
+https://sentienceandethics.org/en/v9/03-the-objection-that-future-beings-are-merely-potential.html
 
 #### 3.1 The objection that we should care only about beings who already exist
 
@@ -7975,7 +7975,7 @@ exist to have lives full of suffering. In short, the animal cause is usually alr
 
 ### What Reasons Are There to Focus on the Long Term?
 
-https://questaodeetica.biblioverse.org/en/v9/04-what-reasons-are-there-to-focus-on-the-long-term.html
+https://sentienceandethics.org/en/v9/04-what-reasons-are-there-to-focus-on-the-long-term.html
 
 #### 4.1 What is longtermism?
 
@@ -8116,7 +8116,7 @@ There seem to be good reasons in favor of the practical focus on the long term. 
 
 ### Should We Focus on Preventing S-Risks or X-Risks?
 
-https://questaodeetica.biblioverse.org/en/v9/05-should-we-focus-on-preventing-s-risks-or-x-risks.html
+https://sentienceandethics.org/en/v9/05-should-we-focus-on-preventing-s-risks-or-x-risks.html
 
 #### 5.1 S-risks and x-risks
 
@@ -8182,7 +8182,7 @@ However, it is also important to remember that the focus on s-risks or x-risks m
 
 ### Which Goals Should We Prioritize in the Long Term?
 
-https://questaodeetica.biblioverse.org/en/v9/06-which-goals-should-we-prioritize-in-the-long-term.html
+https://sentienceandethics.org/en/v9/06-which-goals-should-we-prioritize-in-the-long-term.html
 
 #### 6.1 Different goals someone might want to achieve in the long term
 
@@ -8388,7 +8388,7 @@ There are several goals someone might want to achieve in terms of having the bes
 
 ### What Does the Focus on S-Risks Consist Of?
 
-https://questaodeetica.biblioverse.org/en/v9/07-what-does-the-focus-on-s-risks-consist-of.html
+https://sentienceandethics.org/en/v9/07-what-does-the-focus-on-s-risks-consist-of.html
 
 #### 7.1 Introduction
 
@@ -8427,7 +8427,7 @@ Baumann (2022, p. 39) concludes that all these observations concern what we shou
 
 ### Identifying Risk Factors for S-Risks
 
-https://questaodeetica.biblioverse.org/en/v9/08-identifying-risk-factors-for-s-risks.html
+https://sentienceandethics.org/en/v9/08-identifying-risk-factors-for-s-risks.html
 
 #### 8.1 What risk factors are and why it is important to identify them
 
@@ -8519,7 +8519,7 @@ In the next chapter we will look at a classification of the kinds of strategies 
 
 ### Longtermist Strategies: Broad and Targeted
 
-https://questaodeetica.biblioverse.org/en/v9/09-longtermist-strategies-broad-and-targeted.html
+https://sentienceandethics.org/en/v9/09-longtermist-strategies-broad-and-targeted.html
 
 #### 9.1 What broad strategies and targeted strategies are
 
@@ -8600,7 +8600,7 @@ Above, we looked at some examples of strategies for preventing long-term sufferi
 
 ### Why Focus on Consideration for Sentient Beings and on the Future?
 
-https://questaodeetica.biblioverse.org/en/v9/10-why-focus-on-consideration-for-sentient-beings-and-on-the.html
+https://sentienceandethics.org/en/v9/10-why-focus-on-consideration-for-sentient-beings-and-on-the.html
 
 #### 10.1 Why is the way we will affect future beings so rarely discussed?
 
@@ -8673,7 +8673,7 @@ Unfortunately, we do not currently have these data. The fact is that, at this st
 
 ### Changing Public Debate, Forms of Activism, and Political Institutions
 
-https://questaodeetica.biblioverse.org/en/v9/11-changing-public-debate-forms-of-activism-and-political.html
+https://sentienceandethics.org/en/v9/11-changing-public-debate-forms-of-activism-and-political.html
 
 #### 11.1 Politics and s-risks
 
@@ -8816,7 +8816,7 @@ It is important to pursue such ideals even if their large-scale adoption is not 
 
 ### Shaping Emerging Technologies to Prevent Future Suffering
 
-https://questaodeetica.biblioverse.org/en/v9/12-shaping-emerging-technologies-to-prevent-future-suffering.html
+https://sentienceandethics.org/en/v9/12-shaping-emerging-technologies-to-prevent-future-suffering.html
 
 #### 12.1 Introduction
 
@@ -8914,7 +8914,7 @@ In any case, there is a strategy we can adopt that would help increase both the 
 
 ### The Influence Triad and Future Suffering
 
-https://questaodeetica.biblioverse.org/en/v9/13-the-influence-triad-and-future-suffering.html
+https://sentienceandethics.org/en/v9/13-the-influence-triad-and-future-suffering.html
 
 #### 13.1 Introduction
 
@@ -9199,11 +9199,11 @@ In the absence of either of these two things, the probability of failing to brin
 
 ## Volume X: Biases and Their Influence
 
-https://questaodeetica.biblioverse.org/en/v10/
+https://sentienceandethics.org/en/v10/
 
 ### Biases That Lead Us to Neglect the Problems with the Most Victims
 
-https://questaodeetica.biblioverse.org/en/v10/01-biases-that-lead-us-to-neglect-the-problems-with-the-most.html
+https://sentienceandethics.org/en/v10/01-biases-that-lead-us-to-neglect-the-problems-with-the-most.html
 
 #### 1.1 What biases are
 
@@ -9330,7 +9330,7 @@ We will waste our time and energy if we focus on people who do not aim to reason
 
 ### Biases That Incline Us to Neglect the Situation of Wild Animals
 
-https://questaodeetica.biblioverse.org/en/v10/02-biases-that-incline-us-to-neglect-the-situation-of-wild.html
+https://sentienceandethics.org/en/v10/02-biases-that-incline-us-to-neglect-the-situation-of-wild.html
 
 #### 2.1 Introduction
 
@@ -9604,7 +9604,7 @@ This is in line with what Aristotle said about the virtues[41]. Virtues are deve
 
 ### Biases That Contribute to the Neglect of the Long Term and of S-Risks
 
-https://questaodeetica.biblioverse.org/en/v10/03-biases-that-contribute-to-the-neglect-of-the-long-term.html
+https://sentienceandethics.org/en/v10/03-biases-that-contribute-to-the-neglect-of-the-long-term.html
 
 #### 3.1 Introduction
 
@@ -9746,7 +9746,7 @@ An important strategy for trying to deal with the influence of biases in general
 
 ### Cognitive Biases and Their Influence on Our Decisions That Affect Animals
 
-https://questaodeetica.biblioverse.org/en/v10/04-cognitive-biases-and-their-influence-on-our-decisions.html
+https://sentienceandethics.org/en/v10/04-cognitive-biases-and-their-influence-on-our-decisions.html
 
 #### 4.1 Biases that contribute to resistance to revising beliefs and strategies
 
@@ -10030,7 +10030,7 @@ Here we have confined ourselves to listing a series of biases without a more det
 
 ### Motivated Reasoning and Its Influence on the Evaluation of Arguments
 
-https://questaodeetica.biblioverse.org/en/v10/05-motivated-reasoning-and-its-influence-on-the-evaluation.html
+https://sentienceandethics.org/en/v10/05-motivated-reasoning-and-its-influence-on-the-evaluation.html
 
 #### 5.1 Introduction
 
@@ -10066,7 +10066,7 @@ All of this seems to be at least part of the explanation of why people, includin
 
 ### Some Biases That Can Influence the Choice of Strategies and How the Public Receives Them
 
-https://questaodeetica.biblioverse.org/en/v10/06-some-biases-that-can-influence-the-choice-of-strategies.html
+https://sentienceandethics.org/en/v10/06-some-biases-that-can-influence-the-choice-of-strategies.html
 
 #### 6.1 Introduction
 
@@ -10248,11 +10248,11 @@ In cases like this, perhaps this is not even the result of a bias. It is not tha
 
 ## Volume XI: How Do the Various Ethical Theories Approach the Animal Question?
 
-https://questaodeetica.biblioverse.org/en/v11/
+https://sentienceandethics.org/en/v11/
 
 ### An Introduction to the Central Distinctions in Value Theory
 
-https://questaodeetica.biblioverse.org/en/v11/01-an-introduction-to-the-central-distinctions-in-value.html
+https://sentienceandethics.org/en/v11/01-an-introduction-to-the-central-distinctions-in-value.html
 
 #### 1.1 Theories of value and theories of right action
 
@@ -10458,7 +10458,7 @@ In this chapter we have seen the main distinctions and inquiries in the field of
 
 ### An Introduction to Theories of Well-Being
 
-https://questaodeetica.biblioverse.org/en/v11/02-an-introduction-to-theories-of-well-being.html
+https://sentienceandethics.org/en/v11/02-an-introduction-to-theories-of-well-being.html
 
 #### 2.1 What do theories of well-being aim to investigate?
 
@@ -10685,7 +10685,7 @@ Therefore, whichever theory of well-being we judge to be the most adequate, we m
 
 ### Assessing How Good/Bad a Situation Containing Several Individuals Is
 
-https://questaodeetica.biblioverse.org/en/v11/03-assessing-how-good-bad-a-situation-containing-several.html
+https://sentienceandethics.org/en/v11/03-assessing-how-good-bad-a-situation-containing-several.html
 
 #### 3.1 Introduction
 
@@ -10763,7 +10763,7 @@ In Chapter 6 we will return to this topic and see how the various aspects in ass
 
 ### Value Judgments, Descriptions of Facts, Objectivity, and Subjectivity
 
-https://questaodeetica.biblioverse.org/en/v11/04-value-judgments-descriptions-of-facts-objectivity-and.html
+https://sentienceandethics.org/en/v11/04-value-judgments-descriptions-of-facts-objectivity-and.html
 
 #### 4.1 The idea that value judgments are subjective
 
@@ -10841,7 +10841,7 @@ Important: as we have seen, what we have discussed here concerns the objectivity
 
 ### Categories of Normative Ethical Theories
 
-https://questaodeetica.biblioverse.org/en/v11/05-categories-of-normative-ethical-theories.html
+https://sentienceandethics.org/en/v11/05-categories-of-normative-ethical-theories.html
 
 #### 5.1 Normative ethics and its categories
 
@@ -11060,7 +11060,7 @@ That is, there are many things on which these theories could agree, albeit on di
 
 ### To What Extent Do Ethical Theories Agree About What We Owe Animals?
 
-https://questaodeetica.biblioverse.org/en/v11/06-to-what-extent-do-ethical-theories-agree-about-what-we.html
+https://sentienceandethics.org/en/v11/06-to-what-extent-do-ethical-theories-agree-about-what-we.html
 
 #### 6.1 Introduction
 
@@ -11604,7 +11604,7 @@ Should a similar declaration also be made about our having strong reasons to try
 
 ### Weighing Criteria
 
-https://questaodeetica.biblioverse.org/en/v11/07-weighing-criteria.html
+https://sentienceandethics.org/en/v11/07-weighing-criteria.html
 
 #### 7.1 Introduction
 
@@ -12057,11 +12057,11 @@ In this method several different approaches (or even all of those we saw earlier
 
 ## Volume XII: The Essentials of Animal Ethics
 
-https://questaodeetica.biblioverse.org/en/v12/
+https://sentienceandethics.org/en/v12/
 
 ### Introduction
 
-https://questaodeetica.biblioverse.org/en/v12/00-introduction.html
+https://sentienceandethics.org/en/v12/00-introduction.html
 
 Animal ethics is the branch of ethics that deals with the morality of our decisions that affect nonhuman animals. In this material you will find a general, very introductory and schematic overview of the main questions under discussion in this field, from its emergence to the present day. Rather than focusing on specific authors, it presents a summary of the main arguments of the competing positions on each of the topics covered, which are discussed by a large number of authors. This makes it possible to get a broader idea of the various possible approaches in this field.
 
@@ -12076,7 +12076,7 @@ This volume is a good option for those who have never read about animal ethics a
 
 ### Attempts to Justify Disregarding Animals
 
-https://questaodeetica.biblioverse.org/en/v12/01-attempts-to-justify-disregarding-animals.html
+https://sentienceandethics.org/en/v12/01-attempts-to-justify-disregarding-animals.html
 
 Animals are exploited and killed by humans every day for a wide variety of purposes. They are used as food, clothing, test models, for entertainment, leisure, and as workers or tools. Such use, besides causing their deaths, most of the time also causes them intense suffering, from the moment of birth until the moment they are killed. Despite the harms these activities entail for animals, the default position is that such use is fully justified. Below is a summary of the debate on this topic[1]. On one side are the attempts to justify the default position[2] and, on the other, the criticisms that have been raised against these attempts[3].
 
@@ -12106,7 +12106,7 @@ Animals are exploited and killed by humans every day for a wide variety of purpo
 
 ### The Case for Considering All Sentient Beings
 
-https://questaodeetica.biblioverse.org/en/v12/02-the-case-for-considering-all-sentient-beings.html
+https://sentienceandethics.org/en/v12/02-the-case-for-considering-all-sentient-beings.html
 
 We will now look at the main arguments in defense of the moral consideration of nonhuman animals[5]. All of these arguments converge on the conclusion that every *sentient* being (that is, every being capable of suffering and enjoyment) should receive *full moral consideration* (and not merely *some* consideration, at a lower level). We will also look at some questions related to these arguments. In this section we will not yet discuss the criticisms that have been made of sentience-centered ethics, nor how its proponents have defended it. That will be done in the next section.
 
@@ -12132,7 +12132,7 @@ We will now look at the main arguments in defense of the moral consideration of 
 
 ### The Debate on the Sentience Criterion
 
-https://questaodeetica.biblioverse.org/en/v12/03-the-debate-on-the-sentience-criterion.html
+https://sentienceandethics.org/en/v12/03-the-debate-on-the-sentience-criterion.html
 
 In the previous section we saw the main arguments in favor of a sentience-centered ethics. However, like any other view, sentience-centered ethics also receives many criticisms[10]. Below is a summary of the main criticisms[11] of the sentience criterion, as well as the answers[12] its defenders have offered to these criticisms.
 
@@ -12163,7 +12163,7 @@ In the previous section we saw the main arguments in favor of a sentience-center
 
 ### The Harm of Death and the Reasons Against Killing
 
-https://questaodeetica.biblioverse.org/en/v12/04-the-harm-of-death-and-the-reasons-against-killing.html
+https://sentienceandethics.org/en/v12/04-the-harm-of-death-and-the-reasons-against-killing.html
 
 A common position is that there is nothing wrong with killing certain kinds of animals, as long as death is painless[15]. Listed below are the main attempts to justify this position[16] and the criticisms[17] of these attempts:
 
@@ -12186,7 +12186,7 @@ A common position is that there is nothing wrong with killing certain kinds of a
 
 ### Differences Between Environmentalism and Consideration for Animals
 
-https://questaodeetica.biblioverse.org/en/v12/05-differences-between-environmentalism-and-consideration.html
+https://sentienceandethics.org/en/v12/05-differences-between-environmentalism-and-consideration.html
 
 The term “environmentalism” is applied to views that are very different from one another. Sometimes it is used to refer to positions that aim to preserve the environment as a resource for humans or for animals of other species. At other times it is used to refer to positions holding that certain nonsentient entities (such as ecosystems and species, for example) have value *in themselves*, and not as a resource. In what follows, we will use the term “environmentalism” in this second sense, since it is these perspectives[18] that are usually confused with the defense of animals, and the aim of this section is to make their differences explicit[19]. Much of the confusion arises from failing to see what the ultimate goals of each of these views are (that is, which things are valued *in themselves*) and which things are valued *only as a means* to achieve these goals. The following table sets out the ultimate goals of each of these positions:
 
@@ -12218,7 +12218,7 @@ Most programs and legislation concerning wild animals have environmentalist goal
 
 ### The Situation of Wild Animals and the Proposal to Help Them
 
-https://questaodeetica.biblioverse.org/en/v12/06-the-situation-of-wild-animals-and-the-proposal-to-help.html
+https://sentienceandethics.org/en/v12/06-the-situation-of-wild-animals-and-the-proposal-to-help.html
 
 As we saw in the previous section, most programs dealing with wild animals are driven by environmentalist ideals. In these programs animals are not valued *in themselves*, but only as a means to preserve species and ecosystems. In recent decades, however, several authors[22] have argued that programs dealing with wild animals should have as their goal the good of the animals themselves, seeking to prevent and minimize their suffering and deaths.
 
@@ -12244,7 +12244,7 @@ In this section and the next two we will look at the debate on the proposal to r
 
 ### The Debate on the Proposal to Help Wild Animals (Part 1)
 
-https://questaodeetica.biblioverse.org/en/v12/07-the-debate-on-the-proposal-to-help-wild-animals-part-1.html
+https://sentienceandethics.org/en/v12/07-the-debate-on-the-proposal-to-help-wild-animals-part-1.html
 
 In this section we will continue to address the most common objections to the proposal to help wild animals and how these objections have been answered.
 
@@ -12282,7 +12282,7 @@ In this section we will continue to address the most common objections to the pr
 
 ### The Debate on the Proposal to Help Wild Animals (Part 2)
 
-https://questaodeetica.biblioverse.org/en/v12/08-the-debate-on-the-proposal-to-help-wild-animals-part-2.html
+https://sentienceandethics.org/en/v12/08-the-debate-on-the-proposal-to-help-wild-animals-part-2.html
 
 In this section we will look at the last part of the most common objections to the proposal to reduce the suffering and deaths of wild animals that originate in natural processes, and the answers that have been given to them. We will now discuss objections that deny that we are morally responsible for doing something, or that question the practicality of such a proposal.
 
@@ -12338,7 +12338,7 @@ In chapters 6, 7, and 8 we have seen, in very summarized form, a general overvie
 
 ### What Criteria Should We Use to Help Efficiently?
 
-https://questaodeetica.biblioverse.org/en/v12/09-what-criteria-should-we-use-to-help-efficiently.html
+https://sentienceandethics.org/en/v12/09-what-criteria-should-we-use-to-help-efficiently.html
 
 Suppose our goal is to make the world a less bad place, and that we want to do so as efficiently as possible. What criteria can we use to select: (1) which causes to prioritize, (2) which problems to prioritize within these causes, and (3) to choose strategies? Below is a list of criteria that have been proposed[33].
 
@@ -12360,7 +12360,7 @@ Suppose our goal is to make the world a less bad place, and that we want to do s
 
 ### Which Problems Affect the Largest Numbers of Animals?
 
-https://questaodeetica.biblioverse.org/en/v12/10-which-problems-affect-the-largest-numbers-of-animals.html
+https://sentienceandethics.org/en/v12/10-which-problems-affect-the-largest-numbers-of-animals.html
 
 Below, we will look at the problems that affect the largest numbers of animals[34]
 
@@ -12416,7 +12416,7 @@ These numbers, both of animals harmed by human practices and of those harmed by 
 
 ### Key Concepts in the Debate on the Importance of the Future
 
-https://questaodeetica.biblioverse.org/en/v12/11-key-concepts-in-the-debate-on-the-importance-of-the-future.html
+https://sentienceandethics.org/en/v12/11-key-concepts-in-the-debate-on-the-importance-of-the-future.html
 
 #### 11.1 What are s-risks?
 
@@ -12477,7 +12477,7 @@ S-risks can be classified in terms of various aspects[54]. Here are some example
 
 ### Identifying Risk Factors for S-Risks
 
-https://questaodeetica.biblioverse.org/en/v12/12-identifying-risk-factors-for-s-risks.html
+https://sentienceandethics.org/en/v12/12-identifying-risk-factors-for-s-risks.html
 
 One of the objections to concern with s-risks is the difficulty of estimating the long-term consequences of our decisions. One answer to this objection is to point to the possibility of investigating *risk factors*, which are not themselves s-risks but greatly increase their likelihood or severity[57]. The concept of a risk factor is already widely used in medicine. For example, eating poorly and not exercising are not, in themselves, diseases, but they greatly increase the probability of various diseases, even if they do not necessarily entail them. To know that it is good to avoid these risk factors, it is not necessary to know what each individual's health trajectory will be. Similarly, even if it is hard to estimate what the long-term future will be like, we can try to identify risk factors for s-risks and the actions that would help avoid them.
 
@@ -12507,7 +12507,7 @@ As in the medical context, these catastrophes are more likely to occur if severa
 
 ### Longtermist Strategies: Broad and Targeted
 
-https://questaodeetica.biblioverse.org/en/v12/13-longtermist-strategies-broad-and-targeted.html
+https://sentienceandethics.org/en/v12/13-longtermist-strategies-broad-and-targeted.html
 
 If our goal is for our decisions to have the best impact for all sentient beings, we need to take their long-term impact into account[58]. In this regard, there are two main groups of longtermist strategies: broad and targeted.
 
@@ -12549,7 +12549,7 @@ We will see more about this last point in the next section.
 
 ### Changing Public Debate and Political Institutions
 
-https://questaodeetica.biblioverse.org/en/v12/14-changing-public-debate-and-political-institutions.html
+https://sentienceandethics.org/en/v12/14-changing-public-debate-and-political-institutions.html
 
 In what follows, the term *politics* will be used in a broad sense, encompassing both *institutions* and *public debate*. Dysfunctional politics can encourage polarization, hinder efforts to reduce s-risks, increase the risk of malevolent agents coming to power, and, at the extreme, can even prevent discussion of any ethical question at all[61].
 
@@ -12572,7 +12572,7 @@ Thus, trying to improve politics (both in terms of institutions and in terms of 
 
 ### Debates on Activism Strategies
 
-https://questaodeetica.biblioverse.org/en/v12/15-debates-on-activism-strategies.html
+https://sentienceandethics.org/en/v12/15-debates-on-activism-strategies.html
 
 Another topic whose discussion has grown considerably in recent years is the efficiency of different kinds of strategies in animal advocacy[62]. The following table illustrates some debates about the degree of efficiency of different activism strategies. Important: this debate is not necessarily about “this strategy or that one?” It may be about *how much* to focus on one or the other. A further discussion is whether it would be better for everyone to focus on certain strategies (and whether or not always to focus on the same one), or to have different people focusing on different strategies, and to compensate according to how little a strategy has been tried.
 
@@ -12597,7 +12597,7 @@ Another topic whose discussion has grown considerably in recent years is the eff
 
 ### Evaluating Different Strategies
 
-https://questaodeetica.biblioverse.org/en/v12/16-evaluating-different-strategies.html
+https://sentienceandethics.org/en/v12/16-evaluating-different-strategies.html
 
 Are there metacriteria that could be used to evaluate different strategies[64]? On the basis of the theoretical grounding we saw in chapter 9, we can derive some metacriteria. For example, we can always ask, for each strategy:
 
@@ -12636,6 +12636,6 @@ parameter separately, it not being possible to commensurate them.
 
 ### Conclusion
 
-https://questaodeetica.biblioverse.org/en/v12/17-conclusion.html
+https://sentienceandethics.org/en/v12/17-conclusion.html
 
 In this material we have tried to present a general overview of the main questions discussed in the field of animal ethics. Obviously, for reasons of space, many important questions have been left out. We believe, however, that the material offers a good introductory foundation for those who later wish to go deeper and to have solid grounding for better understanding these and other questions.

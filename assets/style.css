@@ -1,4 +1,4 @@
-/* Questão de Ética. Fraunces (serifada, SOFT) + Plus Jakarta Sans. Mesma família visual de Política Para Iniciantes e do Guia de
+/* Senciência e Ética. Fraunces (serifada, SOFT) + Plus Jakarta Sans. Mesma família visual de Política Para Iniciantes e do Guia de
    Argumentação: topo branco com a marca num bloco escuro arredondado, papel claro, cartões brancos com sombra suave, um gradiente
    de destaque. Identidade própria: marinho, azul-céu e coral. Editado à mão; o movimento fica em fluido.css. */
 :root{
@@ -19,7 +19,6 @@ body{margin:0;background:var(--papel);color:var(--texto);font:400 16.5px/1.65 va
 a{color:var(--noite2);text-underline-offset:.16em}
 a:hover{color:var(--noite)}
 img,svg{max-width:100%}
-.bvbar{position:relative!important}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .wrap.estreito,.estreito{max-width:800px;margin-left:auto;margin-right:auto}
 .wrap-l{max-width:900px;margin:0 auto;padding:0 24px}
@@ -368,7 +367,7 @@ legend{font:600 1rem var(--serif);color:var(--tinta);padding:0 6px}
 .rodape p a{text-decoration:underline}
 .fino-rod{font-size:.78rem;color:#9aa6d8;margin-top:28px;padding-top:18px;border-top:1px solid #ffffff1f}
 @media (max-width:760px){.rodape-in{grid-template-columns:1fr 1fr}.rodape-in>div:first-child{grid-column:1/-1}}
-@media print{.topo,.bvbar,.toc,.estudo,.pratica,.aprofunde,.pager,.rodape,.lido,.busca,.recom,.progresso{display:none!important}.leitura{display:block}.original{font-size:11pt}}
+@media print{.topo,.toc,.estudo,.pratica,.aprofunde,.pager,.rodape,.lido,.busca,.recom,.progresso{display:none!important}.leitura{display:block}.original{font-size:11pt}}
 
 /* gráficos das ferramentas de comparação */
 .graf{background:var(--cartao);border-radius:18px;box-shadow:var(--sombra);padding:16px 18px;margin:14px 0}

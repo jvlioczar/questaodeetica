@@ -1,4 +1,4 @@
-/* Questão de Ética: recursos de estudo extra (editado à mão).
+/* Senciência e Ética: recursos de estudo extra (editado à mão).
    Ouvir, citar, imprimir, destaques e anotações, compartilhar trecho, quiz de início, simulador de debate,
    mapas, linha do tempo, comparador de teorias e Minha jornada. Tudo salvo só no navegador. */
 (function () {
@@ -288,7 +288,7 @@
       /* ----- rodape: medido de baixo para cima, nunca cortado ----- */
       var base = H - Math.round(H * 0.052);
       var tamPe = Math.max(20, Math.round(W * 0.026)), tamAut = Math.max(24, Math.round(W * 0.0315));
-      var site = L('Questão de Ética', 'A Question of Ethics', 'Cuestión de Ética') + ' · questaodeetica.biblioverse.org';
+      var site = L('Senciência e Ética', 'Sentience and Ethics', 'Sintiencia y Ética') + ' · sentienceandethics.org';
       var sSite = ajusta(site, '500', FAM, tamPe, 17);
       var sAut = ajusta('Luciano Carlos Cunha', '700', FAM, tamAut, 20);
       var sLoc = tamPe, locLs = null;
@@ -345,7 +345,7 @@
           pinta();
         });
       });
-      var nomeArq = function () { return L('trecho-questao-de-etica-', 'passage-a-question-of-ethics-', 'fragmento-cuestion-de-etica-') + fmt.k + '.png'; };
+      var nomeArq = function () { return L('trecho-senciencia-e-etica-', 'passage-sentience-and-ethics-', 'fragmento-sintiencia-y-etica-') + fmt.k + '.png'; };
       $('[data-k="img"]', c).addEventListener('click', function () { cv.toBlob(function (b) { baixar(nomeArq(), b); }); });
       var ci = $('[data-k="copiar-img"]', c);
       if (!(navigator.clipboard && window.ClipboardItem)) ci.remove();
@@ -601,13 +601,13 @@
       ls.set('jea-dest', dest); lista();
     });
     $('#jor-exp').addEventListener('click', function () {
-      var md = L('# Meus destaques · Questão de Ética\n\nTextos de Luciano Carlos Cunha, coleção Uma Jornada pela Ética Animal.\n\n', '# My highlights · A Question of Ethics\n\nTexts by Luciano Carlos Cunha, from the collection A Journey Through Animal Ethics.\n\n', '# Mis destacados · Cuestión de Ética\n\nTextos de Luciano Carlos Cunha, de la colección Un recorrido por la ética animal.\n\n');
+      var md = L('# Meus destaques · Senciência e Ética\n\nTextos de Luciano Carlos Cunha, coleção Uma Jornada pela Ética Animal.\n\n', '# My highlights · Sentience and Ethics\n\nTexts by Luciano Carlos Cunha, from the collection A Journey Through Animal Ethics.\n\n', '# Mis destacados · Sintiencia y Ética\n\nTextos de Luciano Carlos Cunha, de la colección Un recorrido por la ética animal.\n\n');
       Object.keys(dest).forEach(function (k) {
         var c = J.c[k]; if (!c) return;
         md += '## ' + c[0] + ' (Vol. ' + c[2] + (c[3] ? L(', cap. ', ', ch. ') + c[3] : '') + ')\n' + location.origin + location.pathname.replace(/minha-jornada\.html$/, '') + c[1] + '\n\n';
         dest[k].forEach(function (h) { md += '> ' + semNum(h.t) + '\n\n' + (h.n ? L('Nota: ', 'Note: ') + h.n + '\n\n' : ''); });
       });
-      baixar(L('meus-destaques-questao-de-etica.md', 'my-highlights-questao-de-etica.md'), md, 'text/markdown;charset=utf-8');
+      baixar(L('meus-destaques-senciencia-e-etica.md', 'my-highlights-sentience-and-ethics.md', 'mis-destacados-sintiencia-y-etica.md'), md, 'text/markdown;charset=utf-8');
     });
     $('#jor-limpa').addEventListener('click', function () { if (window.confirm(L('Apagar todos os destaques e anotações deste navegador?', 'Delete all highlights and notes stored in this browser?'))) { ls.set('jea-dest', {}); lista(); } });
   }

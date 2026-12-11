@@ -1,4 +1,4 @@
-/* Questão de Ética: movimento (editado à mão). Carregado depois de style.css. Transições curtas, tudo desligado em
+/* Senciência e Ética: movimento (editado à mão). Carregado depois de style.css. Transições curtas, tudo desligado em
    prefers-reduced-motion. */
 :root{--mov:cubic-bezier(.22,.7,.2,1)}
 
@@ -10,8 +10,6 @@
 @keyframes vt-entra{from{opacity:0;transform:translateY(12px)}}
 .topo{view-transition-name:topo}
 /* a barra da BiblioVerse fica parada na troca de página */
-#bvbar,.bvbar{view-transition-name:bvbar}
-::view-transition-group(bvbar),::view-transition-old(bvbar),::view-transition-new(bvbar){animation:none}
 
 /* topo ganha sombra ao rolar */
 .topo{transition:box-shadow .3s}
